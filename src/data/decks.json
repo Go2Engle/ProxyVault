@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "fate-grand-order-4ed54cfcd1",
+    "fate-grand-order-full-art-lands-bb10cce009",
     "outer-wilds-updated-f91630c18c",
     "lord-of-the-rings-f5c924cac4",
     "final-fantasy-monsters-81604c9de5",
-    "final-fantasy-monsters-fbe772f9b3",
-    "final-fantasy-989ab58f27",
-    "the-legend-of-zelda-b5559316ed"
+    "final-fantasy-monsters-fbe772f9b3"
   ],
   "decks": [
     {
@@ -27,7 +27,7 @@
       },
       "notes": "Alternative frame options, Tokens",
       "commanderArchetype": "Sokka - Ally Typal, Spellslinger (Jeskai)",
-      "aiUse": "46296.0"
+      "aiUse": ""
     },
     {
       "id": "adventure-time-card-wars-19545214f5",
@@ -47,7 +47,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Reyhan/Yoshimaru - Legends (Abzan)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 10,
@@ -74,7 +74,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Haldan/Pako - Adventures (Temur)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 68,
@@ -101,7 +101,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Sliver Gravemother - Sliver Typal (WUBRG)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 109,
@@ -128,7 +128,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Chandra, Fire of Kaladesh - Burn (Mono-R)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 303,
@@ -155,7 +155,7 @@
       },
       "notes": "BANNED CARD (Dockside), Drive adds 4 cards to replace 2x Island and 2x Mountain, Card Back, Tokens",
       "commanderArchetype": "Baeloth/Crafter - Artifacts, Goad (Izzet)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 80,
@@ -182,7 +182,7 @@
       },
       "notes": "Card Back, Tokens, Bonus Cards",
       "commanderArchetype": "Ezio Auditore - Assassin Typal (WUBRG)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 122,
@@ -209,7 +209,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Azlask - Eldrazi Typal (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 10,
@@ -236,7 +236,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Esika - Giant Typal (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 58,
@@ -263,7 +263,7 @@
       },
       "notes": "Spare cards in the main folder",
       "commanderArchetype": "Avatar Aang - Ally Typal, Element Bending (WUBRG)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -290,7 +290,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Omnath - Landfall (RGWU)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "ATLA - Omnath, Locus of Creation",
@@ -1501,7 +1501,7 @@
       },
       "notes": "",
       "commanderArchetype": "Shu Yun - Spellslinger, Voltron (Jeksai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 105,
@@ -1528,7 +1528,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Orvar - Clones, Spellslinger (Mono-U)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 65,
@@ -1555,7 +1555,7 @@
       },
       "notes": "Card Back",
       "commanderArchetype": "Yusri - Clones, Coin Flips (Izzet)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 10,
@@ -1582,7 +1582,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Greyfax - Clues (Esper)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 65,
@@ -1609,7 +1609,7 @@
       },
       "notes": "Card Back",
       "commanderArchetype": "Zurgo - Voltron (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 76,
@@ -1636,7 +1636,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Urtet - Myr Typal (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 125,
@@ -1663,7 +1663,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Aragorn - Legends, Tokens (RGWU)",
-      "aiUse": "46207.0"
+      "aiUse": ""
     },
     {
       "id": "blasphemous-6662b86178",
@@ -1683,7 +1683,7 @@
       },
       "notes": "",
       "commanderArchetype": "Karlov - Lifegain (Orzhov)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -1710,7 +1710,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Eloise - Aristocrats, Clues (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 87,
@@ -1737,7 +1737,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Umbris - Horror Typal (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Imgur",
         "totalImages": 109,
@@ -1764,7 +1764,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Marina Vendrell - Rooms (WUBRG)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Blue Prince (description states what each card represents)",
@@ -2980,7 +2980,7 @@
       },
       "notes": "",
       "commanderArchetype": "Saskia - Legends, Midrange (BRGW)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 122,
@@ -3007,7 +3007,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Urza, Chief Artificer - Vehicles (Esper)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 303,
@@ -3034,7 +3034,7 @@
       },
       "notes": "",
       "commanderArchetype": "Mairsil - Combo, Control (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 3,
@@ -3061,7 +3061,7 @@
       },
       "notes": "",
       "commanderArchetype": "Rashmi & Ragavan - Artifact Tokens (Temur)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -3088,7 +3088,7 @@
       },
       "notes": "Missing Trading Post, replace with a sideboard card",
       "commanderArchetype": "Mr. House - IP Theme (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 84,
@@ -3115,7 +3115,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Cloud - Equipment, Voltron (Naya)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 82,
@@ -3142,7 +3142,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Ardenn/Rograkh - Voltron (Boros)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 229,
@@ -3169,7 +3169,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Ishai/Jeska - Stax (Jeskai)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 102,
@@ -3196,7 +3196,7 @@
       },
       "notes": "Tokens, Alt Arts",
       "commanderArchetype": "Obeka - Upkeeps, Voltron (Grixis)",
-      "aiUse": "46337.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 154,
@@ -3223,7 +3223,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Isshin - Aggro (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 130,
@@ -3250,7 +3250,7 @@
       },
       "notes": "",
       "commanderArchetype": "Akiri/Silas Renn - Voltron (WUBR)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -3277,7 +3277,7 @@
       },
       "notes": "",
       "commanderArchetype": "Ghave - +1/+1 Counters, Aristocrats (Abzan)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Poison Ivy is Ghave, Guru of Spores",
@@ -4284,7 +4284,7 @@
       },
       "notes": "",
       "commanderArchetype": "Enrika - Zombie Typal (Golgari)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -4311,7 +4311,7 @@
       },
       "notes": "",
       "commanderArchetype": "Mathas - Aikido (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -4338,7 +4338,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Mole Man - Landfall (Mono-G)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 2,
@@ -4365,7 +4365,7 @@
       },
       "notes": "",
       "commanderArchetype": "Omnath - \"Evil\" Legends (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -4392,7 +4392,7 @@
       },
       "notes": "",
       "commanderArchetype": "Kefka - Discard (Grixis)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -4419,7 +4419,7 @@
       },
       "notes": "Rule 0 required for the commander, I recommend Tana, the Bloodsower / Silas Renn as legal commanders",
       "commanderArchetype": "Glint-Eye Nephilim (RULE 0!) - Voltron (UBRG)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 50,
@@ -4446,7 +4446,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Kaalia - Angel & Demon Typal (Mardu)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 77,
@@ -4473,7 +4473,7 @@
       },
       "notes": "",
       "commanderArchetype": "Be'lakor - Demon Typal (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 3,
@@ -4500,7 +4500,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Pir/Toothy - +1+1 Counters (Simic)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -4527,7 +4527,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Captain America - Hero Typal (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 96,
@@ -4554,7 +4554,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Doctor Doom - Villain Typal (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 109,
@@ -4581,7 +4581,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Kyler - Human Typal (Selesnya)",
-      "aiUse": "46207.0",
+      "aiUse": "Yes",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 50,
@@ -4608,7 +4608,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Breya - Artifacts (WUBR)",
-      "aiUse": "46337.0",
+      "aiUse": "Yes",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 192,
@@ -4635,7 +4635,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Marchesa - +1/+1 Counters (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Baron Von Counters Final",
@@ -6062,7 +6062,7 @@
       },
       "notes": "",
       "commanderArchetype": "Hazezon - Deserts, Landfall (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -6089,7 +6089,7 @@
       },
       "notes": "",
       "commanderArchetype": "Queza - Lifegain, Wheels (Esper)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -6116,7 +6116,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Saskia - \"Dune themed\" (BRGW)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 61,
@@ -6143,7 +6143,7 @@
       },
       "notes": "",
       "commanderArchetype": "Sisay - Legends (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -6170,7 +6170,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Feather - Auras, Enchantments (Boros)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 50,
@@ -6197,7 +6197,7 @@
       },
       "notes": "",
       "commanderArchetype": "Child of Alara - God Typal (WUBRG)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 17,
@@ -6224,7 +6224,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "The Gitrog - Landfall (Golgari)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 10,
@@ -6234,7 +6234,7 @@
       }
     },
     {
-      "id": "fate-grand-order-b9c78ef17f",
+      "id": "fate-grand-order-4ed54cfcd1",
       "kind": "deck",
       "theme": "Fate/Grand Order",
       "deckSource": {
@@ -6242,8 +6242,8 @@
         "url": "https://drive.google.com/drive/folders/1F_zTCxiu5IyPCS3ipduPIni52ZM-9fLp?usp=sharing"
       },
       "decklist": {
-        "label": "",
-        "url": ""
+        "label": "Archidekt",
+        "url": "https://archidekt.com/decks/19913180/grand_order_10"
       },
       "creator": {
         "label": "Static_Citizen",
@@ -6251,12 +6251,1376 @@
       },
       "notes": "Fair warning from the creator, the art is pretty spicy/waifu-centric. Card Back, Tokens, Sideboard",
       "commanderArchetype": "Commodore Guff - Superfriends (Jeskai)",
-      "aiUse": "46337.0",
+      "aiUse": "",
+      "preview": {
+        "provider": "Archidekt",
+        "sourceDeckName": "Grand Order 1.0",
+        "sourceUpdatedAt": "2026-03-30T01:04:35.700140Z",
+        "totalCards": 119,
+        "cards": [
+          {
+            "id": "2836853431",
+            "name": "Commodore Guff",
+            "quantity": 1,
+            "category": "Commander",
+            "manaCost": "{1}{U}{R}{W}",
+            "manaValue": 4.0,
+            "typeLine": "Legendary Planeswalker — Guff",
+            "image": "https://cards.scryfall.io/normal/front/9/2/92870fc6-a6bc-4198-bb31-397e07e0e835.jpg?1783915490",
+            "set": "CMM",
+            "collectorNumber": "706"
+          },
+          {
+            "id": "2836853305",
+            "name": "Arena Rector",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{3}{W}",
+            "manaValue": 4.0,
+            "typeLine": "Creature — Human Cleric",
+            "image": "https://cards.scryfall.io/normal/front/6/0/60a24826-55fc-4b1b-98bf-3204ad852765.jpg?1783934872",
+            "set": "BBD",
+            "collectorNumber": "23"
+          },
+          {
+            "id": "2836853317",
+            "name": "Charismatic Conqueror",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{1}{W}",
+            "manaValue": 2.0,
+            "typeLine": "Creature — Vampire Soldier",
+            "image": "https://cards.scryfall.io/normal/front/5/9/599c934d-bfff-43ce-a545-6e3cde124515.jpg?1783913915",
+            "set": "LCC",
+            "collectorNumber": "70"
+          },
+          {
+            "id": "2836853212",
+            "name": "Deepglow Skate",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{4}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Creature — Fish",
+            "image": "https://cards.scryfall.io/normal/front/6/f/6fb36f7b-6d31-413d-8392-ae4f8ca3c0c4.jpg?1783906045",
+            "set": "EOC",
+            "collectorNumber": "70"
+          },
+          {
+            "id": "2836853302",
+            "name": "Djeru, With Eyes Open",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{3}{W}{W}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Creature — Human Warrior",
+            "image": "https://cards.scryfall.io/normal/front/2/2/2234df89-0835-4a17-b5d8-2334ee8f692d.jpg?1783936062",
+            "set": "HOU",
+            "collectorNumber": "10"
+          },
+          {
+            "id": "2855764357",
+            "name": "Dreamtide Whale",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{2}{U}",
+            "manaValue": 3.0,
+            "typeLine": "Creature — Whale",
+            "image": "https://cards.scryfall.io/normal/front/f/d/fd7dc03e-2a61-482a-b7eb-6cdb7f375fd8.jpg?1783911291",
+            "set": "MH3",
+            "collectorNumber": "59"
+          },
+          {
+            "id": "2836853154",
+            "name": "Felidar Guardian",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{3}{W}",
+            "manaValue": 4.0,
+            "typeLine": "Creature — Beast Cat",
+            "image": "https://cards.scryfall.io/normal/front/4/4/44bdbed8-5d21-4bf5-8a32-9623b1139c85.jpg?1783936780",
+            "set": "AER",
+            "collectorNumber": "19"
+          },
+          {
+            "id": "2836853261",
+            "name": "Flux Channeler",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{2}{U}",
+            "manaValue": 3.0,
+            "typeLine": "Creature — Human Wizard",
+            "image": "https://cards.scryfall.io/normal/front/2/6/26a679fa-cefc-4222-a12c-3ab886940956.jpg?1783910345",
+            "set": "PLST",
+            "collectorNumber": "WAR-52"
+          },
+          {
+            "id": "2836853318",
+            "name": "Grand Abolisher",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{W}{W}",
+            "manaValue": 2.0,
+            "typeLine": "Creature — Human Cleric",
+            "image": "https://cards.scryfall.io/normal/front/e/e/ee793ed2-7d59-4640-8868-ad486600df2c.jpg?1783912003",
+            "set": "BIG",
+            "collectorNumber": "2"
+          },
+          {
+            "id": "2836853301",
+            "name": "Lae'zel, Vlaakith's Champion",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Creature — Warrior Gith",
+            "image": "https://cards.scryfall.io/normal/front/1/a/1a93f587-ab72-42da-88c4-31af1c9cdf1b.jpg?1794473330",
+            "set": "CLB",
+            "collectorNumber": "29"
+          },
+          {
+            "id": "2836853307",
+            "name": "Leori, Sparktouched Hunter",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{U}{R}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Creature — Elemental Cat",
+            "image": "https://cards.scryfall.io/normal/front/b/7/b7d2988e-a855-4bfd-8367-f5cbc4eb8560.jpg?1783915468",
+            "set": "CMM",
+            "collectorNumber": "774"
+          },
+          {
+            "id": "2836853265",
+            "name": "Lulu, Stern Guardian",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{2}{U}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Creature — Human Wizard",
+            "image": "https://cards.scryfall.io/normal/front/9/c/9c0b1d5d-2b10-4dde-bb95-8cbf780cca97.jpg?1783906362",
+            "set": "FIC",
+            "collectorNumber": "38"
+          },
+          {
+            "id": "2836853284",
+            "name": "Mila, Crafty Companion // Lukka, Wayward Bonder",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Creature — Fox",
+            "image": "https://cards.scryfall.io/normal/front/8/e/8e4e0f81-f92b-4a3a-bb29-adcc3de211b4.jpg?1783927336",
+            "set": "STX",
+            "collectorNumber": "153"
+          },
+          {
+            "id": "2836853285",
+            "name": "Patrolling Peacemaker",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Creature Artifact — Soldier Robot",
+            "image": "https://cards.scryfall.io/normal/front/1/e/1e06d6be-c2a3-4c73-a916-89674c0ddfed.jpg?1783906067",
+            "set": "EOC",
+            "collectorNumber": "5"
+          },
+          {
+            "id": "2836853331",
+            "name": "Silent Arbiter",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{4}",
+            "manaValue": 4.0,
+            "typeLine": "Creature Artifact — Construct",
+            "image": "https://cards.scryfall.io/normal/front/1/4/14f42cc9-8b7f-4f8a-8d68-8480e668c239.jpg?1783915399",
+            "set": "CMM",
+            "collectorNumber": "972"
+          },
+          {
+            "id": "2836853295",
+            "name": "The Peregrine Dynamo",
+            "quantity": 1,
+            "category": "Creature",
+            "manaCost": "{3}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Creature Artifact — Construct",
+            "image": "https://cards.scryfall.io/normal/front/2/e/2e474c23-22d3-4249-b678-254b178ddf6f.jpg?1783921470",
+            "set": "DMC",
+            "collectorNumber": "19"
+          },
+          {
+            "id": "2836853320",
+            "name": "Chandra, Acolyte of Flame",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{1}{R}{R}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Planeswalker — Chandra",
+            "image": "https://cards.scryfall.io/normal/front/2/c/2cabfcfe-012e-4cab-bba2-24052eac0946.jpg?1783932984",
+            "set": "M20",
+            "collectorNumber": "126"
+          },
+          {
+            "id": "2836853297",
+            "name": "Chandra, Flame's Catalyst",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{4}{R}{R}",
+            "manaValue": 6.0,
+            "typeLine": "Legendary Planeswalker — Chandra",
+            "image": "https://cards.scryfall.io/normal/front/1/e/1e49ce44-5286-4310-88c2-f8a1402b113b.jpg?1783930619",
+            "set": "M21",
+            "collectorNumber": "332"
+          },
+          {
+            "id": "2836853319",
+            "name": "Chandra, Flamecaller",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{4}{R}{R}",
+            "manaValue": 6.0,
+            "typeLine": "Legendary Planeswalker — Chandra",
+            "image": "https://cards.scryfall.io/normal/front/4/9/49fdd0d3-7140-4c12-a41c-37eedd986d9e.jpg?1783937909",
+            "set": "OGW",
+            "collectorNumber": "104"
+          },
+          {
+            "id": "2836853296",
+            "name": "Chandra, Legacy of Fire",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{4}{R}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Planeswalker — Chandra",
+            "image": "https://cards.scryfall.io/normal/front/6/b/6b764e0d-ded0-4036-83b1-de49c6ee8f7e.jpg?1783915480",
+            "set": "CMM",
+            "collectorNumber": "735"
+          },
+          {
+            "id": "2836853234",
+            "name": "Elspeth, Storm Slayer",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{3}{W}{W}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Planeswalker — Elspeth",
+            "image": "https://cards.scryfall.io/normal/front/7/3/73a065e3-b530-4e62-ab3c-4f6f908184ec.jpg?1783907414",
+            "set": "TDM",
+            "collectorNumber": "11"
+          },
+          {
+            "id": "2836853311",
+            "name": "Elspeth, Sun's Champion",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{4}{W}{W}",
+            "manaValue": 6.0,
+            "typeLine": "Legendary Planeswalker — Elspeth",
+            "image": "https://cards.scryfall.io/normal/front/4/6/46dc2519-2729-4bbd-8892-fab6186bf116.jpg?1783913033",
+            "set": "MKC",
+            "collectorNumber": "62"
+          },
+          {
+            "id": "2836853327",
+            "name": "Jace, Architect of Thought",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{2}{U}{U}",
+            "manaValue": 4.0,
+            "typeLine": "Legendary Planeswalker — Jace",
+            "image": "https://cards.scryfall.io/normal/front/c/2/c2be221c-76e2-4b18-a3c1-90ced436d01f.jpg?1783923962",
+            "set": "NEC",
+            "collectorNumber": "93"
+          },
+          {
+            "id": "2836853328",
+            "name": "Narset Transcendent",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{2}{W}{U}",
+            "manaValue": 4.0,
+            "typeLine": "Legendary Planeswalker — Narset",
+            "image": "https://cards.scryfall.io/normal/front/4/8/4816d092-e34b-4397-8599-43d8e85a8f39.jpg?1783938571",
+            "set": "DTK",
+            "collectorNumber": "225"
+          },
+          {
+            "id": "2836853300",
+            "name": "Narset of the Ancient Way",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{1}{U}{R}{W}",
+            "manaValue": 4.0,
+            "typeLine": "Legendary Planeswalker — Narset",
+            "image": "https://cards.scryfall.io/normal/front/f/a/fa7b28d8-b835-44a0-978d-cadfd392fff5.jpg?1783931021",
+            "set": "IKO",
+            "collectorNumber": "195"
+          },
+          {
+            "id": "2836853169",
+            "name": "Saheeli Rai",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{1}{U}{R}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Planeswalker — Saheeli",
+            "image": "https://cards.scryfall.io/normal/front/9/4/94b38464-39cd-4ee6-b9bf-a0bc1e128d9a.jpg?1783937167",
+            "set": "KLD",
+            "collectorNumber": "186"
+          },
+          {
+            "id": "2836853369",
+            "name": "Teferi, Hero of Dominaria",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{3}{W}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Planeswalker — Teferi",
+            "image": "https://cards.scryfall.io/normal/front/0/6/069f45a2-aef4-4b10-8107-3695370b276a.jpg?1783910592",
+            "set": "MB2",
+            "collectorNumber": "90"
+          },
+          {
+            "id": "2836853180",
+            "name": "Teferi, Master of Time",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{2}{U}{U}",
+            "manaValue": 4.0,
+            "typeLine": "Legendary Planeswalker — Teferi",
+            "image": "https://cards.scryfall.io/normal/front/2/d/2d1ff397-2445-459a-ae4e-7bf1cd48f490.jpg?1783930641",
+            "set": "M21",
+            "collectorNumber": "275"
+          },
+          {
+            "id": "2836853236",
+            "name": "Teferi, Temporal Archmage",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{4}{U}{U}",
+            "manaValue": 6.0,
+            "typeLine": "Legendary Planeswalker — Teferi",
+            "image": "https://cards.scryfall.io/normal/front/3/6/368c6e60-804c-447c-bc2b-ac9dc4cab5e7.jpg?1783915687",
+            "set": "CMM",
+            "collectorNumber": "125"
+          },
+          {
+            "id": "2836853298",
+            "name": "Teferi, Temporal Pilgrim",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{3}{U}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Planeswalker — Teferi",
+            "image": "https://cards.scryfall.io/normal/front/2/3/23a4f1ec-eadf-4f1e-8821-f22293ad2580.jpg?1783920103",
+            "set": "BRO",
+            "collectorNumber": "66"
+          },
+          {
+            "id": "2836853237",
+            "name": "Teferi, Time Raveler",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{1}{W}{U}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Planeswalker — Teferi",
+            "image": "https://cards.scryfall.io/normal/front/1/e/1e155fa4-896a-4ba6-939e-03c7877ac47e.jpg?1783910593",
+            "set": "MB2",
+            "collectorNumber": "91"
+          },
+          {
+            "id": "2836853323",
+            "name": "Tezzeret, Artifice Master",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{3}{U}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Planeswalker — Tezzeret",
+            "image": "https://cards.scryfall.io/normal/front/9/5/95b03fbb-10e9-4bf8-8fd3-e99e8c1cd84f.jpg?1783919032",
+            "set": "J22",
+            "collectorNumber": "360"
+          },
+          {
+            "id": "2836853464",
+            "name": "The Eternal Wanderer",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{4}{W}{W}",
+            "manaValue": 6.0,
+            "typeLine": "Legendary Planeswalker",
+            "image": "https://cards.scryfall.io/normal/front/c/3/c391f842-bf99-407d-a369-dddb6eaa4a5a.jpg?1783908490",
+            "set": "PLST",
+            "collectorNumber": "ONE-11"
+          },
+          {
+            "id": "2836853240",
+            "name": "Ugin, the Spirit Dragon",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{8}",
+            "manaValue": 8.0,
+            "typeLine": "Legendary Planeswalker — Ugin",
+            "image": "https://cards.scryfall.io/normal/front/5/8/58c1e824-c8a9-4312-8e4c-a29a26d189a4.jpg?1783938716",
+            "set": "FRF",
+            "collectorNumber": "1"
+          },
+          {
+            "id": "2836853334",
+            "name": "Vronos, Masked Inquisitor",
+            "quantity": 1,
+            "category": "Planeswalker",
+            "manaCost": "{3}{U}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Planeswalker — Vronos",
+            "image": "https://cards.scryfall.io/normal/front/f/d/fdd2504b-ff9b-464c-9595-7dffab3bc5b9.jpg?1783915483",
+            "set": "CMM",
+            "collectorNumber": "729"
+          },
+          {
+            "id": "2855848665",
+            "name": "An Offer You Can't Refuse",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{U}",
+            "manaValue": 1.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/f/e/fe1023a2-c096-4c62-8627-e865b348ba02.jpg?1783906275",
+            "set": "FIC",
+            "collectorNumber": "267"
+          },
+          {
+            "id": "2836853444",
+            "name": "Call the Coppercoats",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/1/7/17844223-f9fb-4cd8-ba8e-d1db07e5ba55.jpg?1783918139",
+            "set": "ONC",
+            "collectorNumber": "60"
+          },
+          {
+            "id": "2836853385",
+            "name": "Counterspell",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{U}{U}",
+            "manaValue": 2.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/8/4/8493131c-0a7b-4be6-a8a2-0b425f4f67fb.jpg?1783915703",
+            "set": "CMM",
+            "collectorNumber": "81"
+          },
+          {
+            "id": "2836853412",
+            "name": "Deflecting Swat",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{2}{R}",
+            "manaValue": 3.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/8/4/84f035e1-6c89-457b-b05f-85680a50ed91.jpg?1783931214",
+            "set": "C20",
+            "collectorNumber": "50"
+          },
+          {
+            "id": "2836853378",
+            "name": "Experimental Augury",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{1}{U}",
+            "manaValue": 2.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/8/b/8b817b17-27cf-4f6b-baf2-4c4dbb3e71d1.jpg?1783906043",
+            "set": "EOC",
+            "collectorNumber": "73"
+          },
+          {
+            "id": "2836853387",
+            "name": "Fierce Guardianship",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{2}{U}",
+            "manaValue": 3.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+            "set": "CMM",
+            "collectorNumber": "94"
+          },
+          {
+            "id": "2836853446",
+            "name": "Gideon's Sacrifice",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{W}",
+            "manaValue": 1.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/d/4/d483b409-1853-4456-a077-daeb77e165ba.jpg?1783913031",
+            "set": "MKC",
+            "collectorNumber": "68"
+          },
+          {
+            "id": "2836853383",
+            "name": "Ignite the Beacon",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{4}{W}",
+            "manaValue": 5.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/4/e/4e11d6f9-0b80-4b19-ab96-23f80b66b409.jpg?1783933480",
+            "set": "WAR",
+            "collectorNumber": "18"
+          },
+          {
+            "id": "2836853282",
+            "name": "Mana Drain",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{U}{U}",
+            "manaValue": 2.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/4/1/416d2d51-8f29-4e95-b037-e8c32b081e6c.jpg?1792506423",
+            "set": "IMA",
+            "collectorNumber": "65"
+          },
+          {
+            "id": "2836853380",
+            "name": "Repeated Reverberation",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{2}{R}{R}",
+            "manaValue": 4.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/1/e/1e94c783-e474-4cbc-a38a-27ad8dd15a7b.jpg?1783932972",
+            "set": "M20",
+            "collectorNumber": "156"
+          },
+          {
+            "id": "2836853335",
+            "name": "Ripples of Potential",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{1}{U}",
+            "manaValue": 2.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/8/e/8e724c6d-3922-406f-b9e6-e478e1039416.jpg?1783906041",
+            "set": "EOC",
+            "collectorNumber": "77"
+          },
+          {
+            "id": "2836853207",
+            "name": "Strix Serenade",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{U}",
+            "manaValue": 1.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/4/2/42ac5ac7-b2f9-4e6f-af41-7e42ac816374.jpg?1783911288",
+            "set": "MH3",
+            "collectorNumber": "71"
+          },
+          {
+            "id": "2836853340",
+            "name": "Swords to Plowshares",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{W}",
+            "manaValue": 1.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/f/8/f87cf997-14b5-4a2c-a7d1-34b7de6561a2.jpg?1783907117",
+            "set": "TDC",
+            "collectorNumber": "134"
+          },
+          {
+            "id": "2836853312",
+            "name": "Teferi's Protection",
+            "quantity": 1,
+            "category": "Instant",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Instant",
+            "image": "https://cards.scryfall.io/normal/front/4/8/483fa1cb-1e35-44f2-a143-98c0f107f5ca.jpg?1783921926",
+            "set": "2X2",
+            "collectorNumber": "32"
+          },
+          {
+            "id": "2836853314",
+            "name": "Blasphemous Act",
+            "quantity": 1,
+            "category": "Sorcery",
+            "manaCost": "{8}{R}",
+            "manaValue": 9.0,
+            "typeLine": "Sorcery",
+            "image": "https://cards.scryfall.io/normal/front/f/b/fbeeb7d0-cda8-414b-82d3-a83f1883bdd2.jpg?1783906038",
+            "set": "EOC",
+            "collectorNumber": "86"
+          },
+          {
+            "id": "2836853408",
+            "name": "Call the Gatewatch",
+            "quantity": 1,
+            "category": "Sorcery",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Sorcery",
+            "image": "https://cards.scryfall.io/normal/front/4/7/4719ac60-2cff-4abb-b9cc-b677d3ac945c.jpg?1783937928",
+            "set": "OGW",
+            "collectorNumber": "16"
+          },
+          {
+            "id": "2836853313",
+            "name": "Farewell",
+            "quantity": 1,
+            "category": "Sorcery",
+            "manaCost": "{4}{W}{W}",
+            "manaValue": 6.0,
+            "typeLine": "Sorcery",
+            "image": "https://cards.scryfall.io/normal/front/4/d/4d8b6418-da30-4c68-b87c-3936eb77620c.jpg?1783906289",
+            "set": "FIC",
+            "collectorNumber": "242"
+          },
+          {
+            "id": "2836853304",
+            "name": "Search for Glory",
+            "quantity": 1,
+            "category": "Sorcery",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Snow Sorcery",
+            "image": "https://cards.scryfall.io/normal/front/b/6/b65c215d-562d-4c7c-bc9f-b1d741050158.jpg?1783928277",
+            "set": "KHM",
+            "collectorNumber": "27"
+          },
+          {
+            "id": "2855816740",
+            "name": "Tezzeret's Gambit",
+            "quantity": 1,
+            "category": "Sorcery",
+            "manaCost": "{3}{U/P}",
+            "manaValue": 4.0,
+            "typeLine": "Sorcery",
+            "image": "https://cards.scryfall.io/normal/front/2/9/29ad5bb3-927d-41d0-a000-3826ea117e52.jpg?1783906052",
+            "set": "EOC",
+            "collectorNumber": "47"
+          },
+          {
+            "id": "2836853368",
+            "name": "Arcane Signet",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{2}",
+            "manaValue": 2.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/2/1/211a1d86-7257-4621-ae05-c2b235c063f0.jpg?1783909635",
+            "set": "DSC",
+            "collectorNumber": "92"
+          },
+          {
+            "id": "2836853242",
+            "name": "Everflowing Chalice",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{0}",
+            "manaValue": 0.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/5/d/5d659b0c-dc93-464f-847f-2af075caf145.jpg?1783906240",
+            "set": "FIC",
+            "collectorNumber": "343"
+          },
+          {
+            "id": "2879148563",
+            "name": "Grafdigger's Cage",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{1}",
+            "manaValue": 1.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/1/b/1b9a5015-9066-4150-8fce-79601d6612ca.jpg?1783910553",
+            "set": "MB2",
+            "collectorNumber": "222"
+          },
+          {
+            "id": "2836853346",
+            "name": "Ichormoon Gauntlet",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{2}{U}",
+            "manaValue": 3.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/2/c/2c093ce0-2561-4847-ab58-f6f1650d743e.jpg?1786522813",
+            "set": "ONE",
+            "collectorNumber": "56"
+          },
+          {
+            "id": "2836853458",
+            "name": "Meekstone",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{1}",
+            "manaValue": 1.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/0/d/0de14efd-ce55-4cb8-87d1-f3d1b127247e.jpg?1783910552",
+            "set": "MB2",
+            "collectorNumber": "227"
+          },
+          {
+            "id": "2836853350",
+            "name": "Mox Amber",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{0}",
+            "manaValue": 0.0,
+            "typeLine": "Legendary Artifact",
+            "image": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1783934955",
+            "set": "DOM",
+            "collectorNumber": "224"
+          },
+          {
+            "id": "2836853204",
+            "name": "Sol Ring",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{1}",
+            "manaValue": 1.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/8/2/82f1a8a3-7fdb-49a3-9649-b5c0b4755cd5.jpg?1783909635",
+            "set": "DSC",
+            "collectorNumber": "94"
+          },
+          {
+            "id": "2836853364",
+            "name": "Talisman of Conviction",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{2}",
+            "manaValue": 2.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/d/e/dec517e7-bc4d-4986-ba3c-89866a29991d.jpg?1783912341",
+            "set": "PIP",
+            "collectorNumber": "243"
+          },
+          {
+            "id": "2836853362",
+            "name": "Talisman of Creativity",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{2}",
+            "manaValue": 2.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/a/6/a6104a32-95ba-4003-bd02-12c567631990.jpg?1783914592",
+            "set": "WHO",
+            "collectorNumber": "248"
+          },
+          {
+            "id": "2836853360",
+            "name": "Talisman of Progress",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{2}",
+            "manaValue": 2.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/c/1/c1f67117-3d40-466d-9ea8-f75e1ad10b45.jpg?1783914589",
+            "set": "WHO",
+            "collectorNumber": "253"
+          },
+          {
+            "id": "2836853347",
+            "name": "The Chain Veil",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{4}",
+            "manaValue": 4.0,
+            "typeLine": "Legendary Artifact",
+            "image": "https://cards.scryfall.io/normal/front/0/4/0415cc0e-979e-42cc-a56d-88d13153a7de.jpg?1783939159",
+            "set": "M15",
+            "collectorNumber": "215"
+          },
+          {
+            "id": "2905141616",
+            "name": "Torpor Orb",
+            "quantity": 1,
+            "category": "Artifact",
+            "manaCost": "{2}",
+            "manaValue": 2.0,
+            "typeLine": "Artifact",
+            "image": "https://cards.scryfall.io/normal/front/8/a/8a5b90f3-1a34-4dcb-90ee-e7cc2ceec256.jpg?1783910548",
+            "set": "MB2",
+            "collectorNumber": "236"
+          },
+          {
+            "id": "2836853259",
+            "name": "All Will Be One",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{3}{R}{R}",
+            "manaValue": 5.0,
+            "typeLine": "Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/6/d/6d75e1f4-bd63-428e-8e6e-131594b3ba44.jpg?1783918036",
+            "set": "ONE",
+            "collectorNumber": "118"
+          },
+          {
+            "id": "2836853254",
+            "name": "Anointed Procession",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{3}{W}",
+            "manaValue": 4.0,
+            "typeLine": "Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/9/a/9a52c265-6920-4929-ba0a-70da08df01f1.jpg?1783936544",
+            "set": "AKH",
+            "collectorNumber": "2"
+          },
+          {
+            "id": "2836853306",
+            "name": "Ever-Watching Threshold",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{2}{U}",
+            "manaValue": 3.0,
+            "typeLine": "Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/1/f/1fb0d8fa-48d0-4143-b8c4-d3b01a0bd7cc.jpg?1783918721",
+            "set": "SCD",
+            "collectorNumber": "50"
+          },
+          {
+            "id": "2836853263",
+            "name": "Inexorable Tide",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{3}{U}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/a/9/a992fad9-1dd1-47fe-b315-a62f7875f3be.jpg?1783906279",
+            "set": "FIC",
+            "collectorNumber": "265"
+          },
+          {
+            "id": "2836853299",
+            "name": "Oath of Gideon",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Legendary Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/b/8/b8a3f02b-9408-46a5-8d25-f5cec553d600.jpg?1783915447",
+            "set": "CMM",
+            "collectorNumber": "830"
+          },
+          {
+            "id": "2836853410",
+            "name": "Oath of Teferi",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{3}{W}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Legendary Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/f/7/f7474f9e-a994-4ed7-83df-22edd8219e24.jpg?1783915413",
+            "set": "CMM",
+            "collectorNumber": "934"
+          },
+          {
+            "id": "2836853303",
+            "name": "Resourceful Defense",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{2}{W}",
+            "manaValue": 3.0,
+            "typeLine": "Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/7/8/78743ab3-0289-4799-b139-a37964532b92.jpg?1783906046",
+            "set": "EOC",
+            "collectorNumber": "67"
+          },
+          {
+            "id": "2879148866",
+            "name": "Rest in Peace",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{1}{W}",
+            "manaValue": 2.0,
+            "typeLine": "Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/c/d/cda8edb5-f42d-46a4-8469-a121222c7e75.jpg?1783910574",
+            "set": "MB2",
+            "collectorNumber": "150"
+          },
+          {
+            "id": "2836853366",
+            "name": "Smoke",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{R}{R}",
+            "manaValue": 2.0,
+            "typeLine": "Enchantment",
+            "image": "https://cards.scryfall.io/normal/front/c/2/c2069f9b-578a-45da-bd52-3c208465be88.jpg?1783947824",
+            "set": "4ED",
+            "collectorNumber": "222"
+          },
+          {
+            "id": "2836853209",
+            "name": "Teferi's Talent",
+            "quantity": 1,
+            "category": "Enchantment",
+            "manaCost": "{3}{U}{U}",
+            "manaValue": 5.0,
+            "typeLine": "Enchantment — Aura",
+            "image": "https://cards.scryfall.io/normal/front/5/6/56f642ae-68f3-4eeb-8b3f-a9fe1596231d.jpg?1783917250",
+            "set": "MOC",
+            "collectorNumber": "74"
+          },
+          {
+            "id": "2836853309",
+            "name": "Arid Mesa",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/2/5/25ac5405-df7b-4097-914a-022cb18e20d4.jpg?1783926797",
+            "set": "MH2",
+            "collectorNumber": "244"
+          },
+          {
+            "id": "2836853396",
+            "name": "Cascade Bluffs",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/3/a/3aa15173-06c7-4d25-97c8-523d23eaf973.jpg?1783906016",
+            "set": "EOC",
+            "collectorNumber": "153"
+          },
+          {
+            "id": "2836853351",
+            "name": "Command Tower",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/6/0/605b2218-0eab-4c9d-a5d8-7fab342137a0.jpg?1783906199",
+            "set": "FIC",
+            "collectorNumber": "486"
+          },
+          {
+            "id": "2836853216",
+            "name": "Deserted Beach",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/e/d/ed66e849-8fc9-46a1-9b8a-6845b5bc0734.jpg?1783914584",
+            "set": "WHO",
+            "collectorNumber": "270"
+          },
+          {
+            "id": "2836853353",
+            "name": "Eiganjo, Seat of the Empire",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Legendary Land",
+            "image": "https://cards.scryfall.io/normal/front/c/3/c375a022-5b57-496d-a802-e4ea8376e9e4.jpg?1783923818",
+            "set": "NEO",
+            "collectorNumber": "268"
+          },
+          {
+            "id": "2836853197",
+            "name": "Elegant Parlor",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Plains Mountain",
+            "image": "https://cards.scryfall.io/normal/front/7/2/72c6d541-e2cb-4d6e-acac-90a8f53b7006.jpg?1783912824",
+            "set": "MKM",
+            "collectorNumber": "260"
+          },
+          {
+            "id": "2836853342",
+            "name": "Flooded Strand",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/8/f/8f85e12c-196b-4459-b81f-0c9c854e9f57.jpg?1783911240",
+            "set": "MH3",
+            "collectorNumber": "220"
+          },
+          {
+            "id": "2836853398",
+            "name": "Great Hall of the Citadel",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/2/1/219c7b57-b62b-42d1-85d9-4b57624a3f54.jpg?1783916233",
+            "set": "LTR",
+            "collectorNumber": "254"
+          },
+          {
+            "id": "2836853220",
+            "name": "Hallowed Fountain",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Plains Island",
+            "image": "https://cards.scryfall.io/normal/front/a/f/af7091c9-5f98-4078-a42b-c9e057346d9b.jpg?1783940321",
+            "set": "RTR",
+            "collectorNumber": "241"
+          },
+          {
+            "id": "2836853198",
+            "name": "Interplanar Beacon",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/1/3/132d8e2a-e1dd-4867-8e8c-e48b9450b350.jpg?1783933367",
+            "set": "WAR",
+            "collectorNumber": "247"
+          },
+          {
+            "id": "2836853355",
+            "name": "Island",
+            "quantity": 4,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Basic Land — Island",
+            "image": "https://cards.scryfall.io/normal/front/a/a/aaa212be-1db5-4493-86c8-c01d29348e31.jpg?1783905909",
+            "set": "EOE",
+            "collectorNumber": "269"
+          },
+          {
+            "id": "2836853394",
+            "name": "Karn's Bastion",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/2/2/22017ec2-3552-4865-af76-dba042b141f5.jpg?1783906011",
+            "set": "EOC",
+            "collectorNumber": "163"
+          },
+          {
+            "id": "2836853200",
+            "name": "Meticulous Archive",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Plains Island",
+            "image": "https://cards.scryfall.io/normal/front/6/5/652236c2-84ef-45e4-b5fc-ed6170bc3d6c.jpg?1783912824",
+            "set": "MKM",
+            "collectorNumber": "264"
+          },
+          {
+            "id": "2836853400",
+            "name": "Mobilized District",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/c/7/c7921b97-083b-480a-a7df-f2ab82e6f8fb.jpg?1783915386",
+            "set": "CMM",
+            "collectorNumber": "1011"
+          },
+          {
+            "id": "2836853221",
+            "name": "Mountain",
+            "quantity": 2,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Basic Land — Mountain",
+            "image": "https://cards.scryfall.io/normal/front/d/e/de0ac2b0-175b-4e71-9172-ce2a72234818.jpg?1783905907",
+            "set": "EOE",
+            "collectorNumber": "274"
+          },
+          {
+            "id": "2836853202",
+            "name": "Mystic Gate",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/f/4/f43e51f2-5d54-47ec-b573-cc1759681e9a.jpg?1783911327",
+            "set": "M3C",
+            "collectorNumber": "359"
+          },
+          {
+            "id": "2836853218",
+            "name": "Nesting Grounds",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/e/9/e99933e3-9237-45e8-b067-44367fc21430.jpg?1783906216",
+            "set": "FIC",
+            "collectorNumber": "408"
+          },
+          {
+            "id": "2836853402",
+            "name": "Otawara, Soaring City",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Legendary Land",
+            "image": "https://cards.scryfall.io/normal/front/4/8/486d7edc-d983-41f0-8b78-c99aecd72996.jpg?1783923816",
+            "set": "NEO",
+            "collectorNumber": "271"
+          },
+          {
+            "id": "2836853344",
+            "name": "Perilous Landscape",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/6/1/61fc78e0-d0db-4ecb-a29a-f1a437d7987c.jpg?1783906975",
+            "set": "TDC",
+            "collectorNumber": "383"
+          },
+          {
+            "id": "2836853203",
+            "name": "Plains",
+            "quantity": 3,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Basic Land — Plains",
+            "image": "https://cards.scryfall.io/normal/front/d/3/d3bd857b-87d0-4a0f-9aac-0b1b661bb3bd.jpg?1783911204",
+            "set": "MH3",
+            "collectorNumber": "311"
+          },
+          {
+            "id": "2877770684",
+            "name": "Plateau",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Plains Mountain",
+            "image": "https://cards.scryfall.io/normal/front/c/6/c6ae9cff-8646-4069-8761-df734e067beb.jpg?1783948277",
+            "set": "3ED",
+            "collectorNumber": "284"
+          },
+          {
+            "id": "2836853391",
+            "name": "Plaza of Heroes",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/a/2/a2cfcf67-f83c-43af-9e2d-5513fcdde835.jpg?1783921260",
+            "set": "DMU",
+            "collectorNumber": "252"
+          },
+          {
+            "id": "2836853223",
+            "name": "Raugrin Triome",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Plains Island Mountain",
+            "image": "https://cards.scryfall.io/normal/front/0/2/02138fbb-3962-4348-8d31-faaefba0b8b2.jpg?1783931001",
+            "set": "IKO",
+            "collectorNumber": "251"
+          },
+          {
+            "id": "2836853228",
+            "name": "Reflecting Pool",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/1/8/18a1b3f5-473d-45ca-be0d-e67e77ba30ce.jpg?1783922656",
+            "set": "CLB",
+            "collectorNumber": "358"
+          },
+          {
+            "id": "2836853232",
+            "name": "Rugged Prairie",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/8/1/81d91591-8d44-40cc-9941-c455f9722958.jpg?1783906008",
+            "set": "EOC",
+            "collectorNumber": "174"
+          },
+          {
+            "id": "2836853230",
+            "name": "Sacred Foundry",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Plains Mountain",
+            "image": "https://cards.scryfall.io/normal/front/b/7/b7b598d0-535d-477d-a33d-d6a10ff5439a.jpg?1783934100",
+            "set": "GRN",
+            "collectorNumber": "254"
+          },
+          {
+            "id": "2836853357",
+            "name": "Scalding Tarn",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/7/1/71e491c5-8c07-449b-b2f1-ffa052e6d311.jpg?1783926793",
+            "set": "MH2",
+            "collectorNumber": "254"
+          },
+          {
+            "id": "2836853226",
+            "name": "Sea of Clouds",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/d/4/d4fb722f-40af-4bd1-b660-e8186b98f233.jpg?1783922655",
+            "set": "CLB",
+            "collectorNumber": "360"
+          },
+          {
+            "id": "2836853389",
+            "name": "Sokenzan, Crucible of Defiance",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Legendary Land",
+            "image": "https://cards.scryfall.io/normal/front/a/a/aa548dcd-c1dd-492d-a69f-c65dfeef0633.jpg?1783923814",
+            "set": "NEO",
+            "collectorNumber": "276"
+          },
+          {
+            "id": "2836853136",
+            "name": "Spectator Seating",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/2/f/2f6f1453-fe93-4a29-965c-5f867a81e8b3.jpg?1783928740",
+            "set": "CMR",
+            "collectorNumber": "356"
+          },
+          {
+            "id": "2836853214",
+            "name": "Steam Vents",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Island Mountain",
+            "image": "https://cards.scryfall.io/normal/front/b/6/b66daa94-d367-4812-9f18-f35378c1febb.jpg?1783904394",
+            "set": "ECL",
+            "collectorNumber": "267"
+          },
+          {
+            "id": "2836853405",
+            "name": "Stormcarved Coast",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/5/4/54fe029f-e173-4a16-bdb4-394847b4e50b.jpg?1783914572",
+            "set": "WHO",
+            "collectorNumber": "308"
+          },
+          {
+            "id": "2836853359",
+            "name": "Sundown Pass",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/1/2/12ca1b4f-3e98-4ad4-93fe-c4c2de09aa58.jpg?1783908055",
+            "set": "INR",
+            "collectorNumber": "286"
+          },
+          {
+            "id": "2836853310",
+            "name": "Thundering Falls",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Island Mountain",
+            "image": "https://cards.scryfall.io/normal/front/1/7/17260fff-b239-4af4-9306-3236ae3fa5a5.jpg?1783912822",
+            "set": "MKM",
+            "collectorNumber": "269"
+          },
+          {
+            "id": "2836853404",
+            "name": "Training Center",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land",
+            "image": "https://cards.scryfall.io/normal/front/b/1/b15c58c0-4d42-488e-bb9d-7a550d9ea5e6.jpg?1783928737",
+            "set": "CMR",
+            "collectorNumber": "358"
+          },
+          {
+            "id": "2877770446",
+            "name": "Tundra",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Plains Island",
+            "image": "https://cards.scryfall.io/normal/front/9/c/9c9d5f72-e199-4d5b-ae7e-cc5b9bdfae99.jpg?1783948275",
+            "set": "3ED",
+            "collectorNumber": "289"
+          },
+          {
+            "id": "2877770138",
+            "name": "Volcanic Island",
+            "quantity": 1,
+            "category": "Land",
+            "manaCost": "",
+            "manaValue": 0.0,
+            "typeLine": "Land — Island Mountain",
+            "image": "https://cards.scryfall.io/normal/front/b/1/b12e5430-0e80-47dd-80ac-85728b656a24.jpg?1783948277",
+            "set": "3ED",
+            "collectorNumber": "291"
+          }
+        ]
+      },
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 89,
         "partial": false,
-        "path": "./data/galleries/fate-grand-order-b9c78ef17f.json",
+        "path": "./data/galleries/fate-grand-order-4ed54cfcd1.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1_AOLFzs8N1K2IXZFSJWLVdSHgzpn5Q5P&sz=w520"
       }
     },
@@ -6278,7 +7642,7 @@
       },
       "notes": "Tokens, Sideboard, Alt Arts",
       "commanderArchetype": "Nahiri - Equipment, Tokens (Boros)",
-      "aiUse": "46337.0"
+      "aiUse": ""
     },
     {
       "id": "final-fantasy-dc115b27c4",
@@ -6298,7 +7662,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Professor Hojo - Voltron (Mono-G)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 157,
@@ -6325,7 +7689,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Tifa - Extra Combats (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 191,
@@ -6352,7 +7716,7 @@
       },
       "notes": "Card Back, Tokens, Alternate Commander Arts",
       "commanderArchetype": "Henzie - Goodstuff, Reanimator (Jund)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 215,
@@ -6379,7 +7743,7 @@
       },
       "notes": "Card Back, Tokens, Alternate Non-Creature Frames",
       "commanderArchetype": "Helga - Combo, Creaturestorm (Bant)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 215,
@@ -6406,7 +7770,7 @@
       },
       "notes": "Includes the full precon + 46 upgrades",
       "commanderArchetype": "Tidus - +1/+1 Counters (Bant)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 4,
@@ -6433,7 +7797,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Go-Shintai - Shrines (WUBRG)",
-      "aiUse": "46207.0"
+      "aiUse": ""
     },
     {
       "id": "full-metal-alchemist-0c3ba00d65",
@@ -6453,7 +7817,7 @@
       },
       "notes": "Card Back",
       "commanderArchetype": "Ludevic/Silas - Artifacts (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Elric Brothers",
@@ -7676,7 +9040,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Gnostro - Spellslinger (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 99,
@@ -7703,7 +9067,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Rex Nebula - Vehicles (Boros)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 52,
@@ -7730,7 +9094,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Gwen Stacy - Cast From Exile (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 101,
@@ -7757,7 +9121,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Sidisi - Zombie Typal, Reanimator (Sultai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -7784,7 +9148,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Phage - Voltron(ish) (Mono-B)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -7811,7 +9175,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Queen Marchesa - Aikido (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -7838,7 +9202,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Zurgo & Ojutai - Dragon Typal (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -7865,7 +9229,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Kaalia - Dragon Typal (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Dracarys! Daenerys Targaryen EDH",
@@ -9148,7 +10512,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Edward Kenway - Pirate Typal (Grixis)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 51,
@@ -9175,7 +10539,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Vihaan - Aristocrats, Treasure (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 86,
@@ -9202,7 +10566,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Merry/Pippin - Food, Tokens (Abzan)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 66,
@@ -9229,7 +10593,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Jared - Aikido, Monarch (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Jared Targaryen, True Heir",
@@ -10464,7 +11828,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Queen Marchesa - Aikido, Monarch (Mardu)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 92,
@@ -10491,7 +11855,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Marchesa - Crime, Goad (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 66,
@@ -10518,7 +11882,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Marchesa - Control, Crimes (Grixis)",
-      "aiUse": "46324.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 55,
@@ -10545,7 +11909,7 @@
       },
       "notes": "",
       "commanderArchetype": "Marina Vendrell - Rooms (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -10572,7 +11936,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Anikthea - Enchantress (Abzan)",
-      "aiUse": "46344.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 110,
@@ -10599,7 +11963,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Phelddagrif - Group Hug (Bant)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Happy Tree Friends",
@@ -11762,7 +13126,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Saheeli - Clones, Energy (Temur)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 124,
@@ -11789,7 +13153,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Sidar Jabari - Knights (Esper)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 5,
@@ -11816,7 +13180,7 @@
       },
       "notes": "",
       "commanderArchetype": "Muldrotha - Landfall, Reanimator (Sultai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Homestuck",
@@ -12919,7 +14283,7 @@
       },
       "notes": "Card Back",
       "commanderArchetype": "Aloy - Artifact Creatures (Simic)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 101,
@@ -12946,7 +14310,7 @@
       },
       "notes": "",
       "commanderArchetype": "Rocco - Combo, Toolbox (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 5,
@@ -12973,7 +14337,7 @@
       },
       "notes": "",
       "commanderArchetype": "Uril - Enchantments, Voltron (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 4,
@@ -13000,7 +14364,7 @@
       },
       "notes": "",
       "commanderArchetype": "Narset - Spellslinger, Tokens (Jeskai)",
-      "aiUse": "46337.0"
+      "aiUse": ""
     },
     {
       "id": "k-pop-demon-hunters-huntr-x-8a224c0f93",
@@ -13020,7 +14384,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Lyse Hext - Spellslinger, Voltron (Azorius)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 6,
@@ -13047,7 +14411,7 @@
       },
       "notes": "",
       "commanderArchetype": "Okaun/Zndrsplt - Coin Flips, Chaos (Izzet)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -13074,7 +14438,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Narset - Voltron (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 6,
@@ -13101,7 +14465,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Jodah - Legends (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 58,
@@ -13128,7 +14492,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Immard - Midrange, Proliferate (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Gangplank, Reaver King",
@@ -14543,7 +15907,7 @@
       },
       "notes": "",
       "commanderArchetype": "Wilhelt - Aristocrats, Zombie Typal (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -14570,7 +15934,7 @@
       },
       "notes": "Many sideboard options, including Merry/Pippin as alt commanders",
       "commanderArchetype": "Frodo/Sam - Food, Lifegain (Abzan)",
-      "aiUse": "46350.0"
+      "aiUse": ""
     },
     {
       "id": "lovecraft-mythos-king-in-yellow-e142ff8681",
@@ -14590,7 +15954,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Nihiloor - Horror Typal (Esper)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 49,
@@ -14617,7 +15981,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Ygra - Aristocrats, Food (Golgari)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 134,
@@ -14644,7 +16008,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Wolverine - Voltron (Gruul)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Wolverine, Best There Is",
@@ -15963,7 +17327,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Havi - Legends (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 14,
@@ -15990,7 +17354,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Locust God - Wheels (Izzet)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 50,
@@ -16017,7 +17381,7 @@
       },
       "notes": "Check Source Post for sideboard and alternate art options",
       "commanderArchetype": "Brokkos - Infect, Mutate (Sultai)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 93,
@@ -16044,7 +17408,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "N'ghathrod - Horror Typal, Mill (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 56,
@@ -16071,7 +17435,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Etrata - Face Down (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Etrata, Corrupting Influence",
@@ -17654,7 +19018,7 @@
       },
       "notes": "Tokens, Sundering Eruption's typeline says Land instead of Sorcery",
       "commanderArchetype": "Cloud - Equipment (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 280,
@@ -17681,7 +19045,7 @@
       },
       "notes": "Spare Card: Skeleton Archer",
       "commanderArchetype": "Wandering Minstrel - Landfall, IP-themed (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 10,
@@ -17708,7 +19072,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Eshki or Ureni - Dragon Typal (Temur)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 269,
@@ -17735,7 +19099,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Aragorn - Legends, Tokens (RGWU)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "My Hero Deck",
@@ -18970,7 +20334,7 @@
       },
       "notes": "",
       "commanderArchetype": "Tazri - Activated Abilities (WUBRG)",
-      "aiUse": "46304.0"
+      "aiUse": ""
     },
     {
       "id": "naruto-fafa442cc3",
@@ -18990,7 +20354,7 @@
       },
       "notes": "Deck contains 105 cards, Card Back, Tokens",
       "commanderArchetype": "Yuriko - Ninja Typal (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 100,
@@ -19017,7 +20381,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Shorikai - Artifacts, Vehicles (Azorius)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 171,
@@ -19044,7 +20408,7 @@
       },
       "notes": "Card Back, Tokens, Alt Art Options",
       "commanderArchetype": "The Vision - Artifacts, Voltron (Colourless)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 7,
@@ -19071,7 +20435,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Gale/Archaeologist - Storm (Izzet)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 51,
@@ -19098,7 +20462,7 @@
       },
       "notes": "Card Back, Tokens, Alt Art Options, Side Board options",
       "commanderArchetype": "Aragorn - Monarch, Multicolor Matters (WURG)",
-      "aiUse": "46296.0"
+      "aiUse": ""
     },
     {
       "id": "one-piece-ce8c965dac",
@@ -19118,7 +20482,7 @@
       },
       "notes": "",
       "commanderArchetype": "Beckett Brass - Pirate Typal (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 100,
@@ -19145,7 +20509,7 @@
       },
       "notes": "Drive contains additional card options, use Decklist for OG build, Card Back, Tokens",
       "commanderArchetype": "Jodah - Legends (WUBRG)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 235,
@@ -19172,7 +20536,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Mathas - Control, IP Themed (Mardu)",
-      "aiUse": "46304.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 235,
@@ -19199,7 +20563,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Infinite Guideline - Multicolor (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Outer Wilds",
@@ -20398,7 +21762,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Infinite Guideline - Explore, Multicolor (WUBRG)",
-      "aiUse": "46353.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Outer Wilds New",
@@ -21614,7 +22978,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Frodo/Sam - Food, Primal Surge (Abzan)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 82,
@@ -21641,7 +23005,7 @@
       },
       "notes": "Spare Card: Sage of Fables",
       "commanderArchetype": "Marchesa - +1/+1 Counters, Theft (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Life will change",
@@ -22828,7 +24192,7 @@
       },
       "notes": "Deck requires 2x each Basic Land, Tokens",
       "commanderArchetype": "Tazri - Dungeons, Party (WUBRG)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 128,
@@ -22855,7 +24219,7 @@
       },
       "notes": "Card Back",
       "commanderArchetype": "Prosper - Cast From Exile, Treasure (Rakdos)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 80,
@@ -22882,7 +24246,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Terra - Enchantments, Summons (WUBRG)",
-      "aiUse": "46296.0"
+      "aiUse": ""
     },
     {
       "id": "pixel-art-63a3b37852",
@@ -22902,7 +24266,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Ur-Dragon - Dragon Typal (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -22929,7 +24293,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "The First Sliver - Sliver Typal (WUBRG)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 163,
@@ -22956,7 +24320,7 @@
       },
       "notes": "",
       "commanderArchetype": "Sisay - Legends (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -22983,7 +24347,7 @@
       },
       "notes": "Pokémon TCG Borders, Tokens",
       "commanderArchetype": "Atla Palani - Dinosaur Typal (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Imgur",
         "totalImages": 89,
@@ -23010,7 +24374,7 @@
       },
       "notes": "",
       "commanderArchetype": "Sisay - Legends (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "[C] Mighty Morphin Sisay- Budget friendly version",
@@ -24245,7 +25609,7 @@
       },
       "notes": "BANNED CARD (Dockside), Tokens",
       "commanderArchetype": "Sisay - cEDH (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 90,
@@ -24272,7 +25636,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Coram - Mill, Reanimator (Jund)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 120,
@@ -24299,7 +25663,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Me, the Immortal - +1/+1 Counters (Temur)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 107,
@@ -24326,7 +25690,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Sophia - Food, Dog Typal (Bant)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Samy et Scooby !",
@@ -25321,7 +26685,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Tetsuo - Voltron (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 111,
@@ -25348,7 +26712,7 @@
       },
       "notes": "",
       "commanderArchetype": "Wandering Minstrel - Landfall (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -25375,7 +26739,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Rocco - Cast From Exile, Food (Naya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 219,
@@ -25402,7 +26766,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Hargilde/Wernog - Blink/Flicker, Clues (Esper)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 219,
@@ -25429,7 +26793,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Aeve - Ooze Typal (Mono-G)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -25456,7 +26820,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "The Scarab God - Zombie Typal (Dimir)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 189,
@@ -25483,7 +26847,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Dr. Eggman - Constructs (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 6,
@@ -25510,7 +26874,7 @@
       },
       "notes": "",
       "commanderArchetype": "Jhoira - Artifacts (Izzet)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Miles \"Tails\" Prower is Jhoira, Ageless Innovator!",
@@ -26577,7 +27941,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Phelddagrif/Keruga - Group Hug (Bant)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 107,
@@ -26604,7 +27968,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Second Doctor/Donna - Aikido (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 9,
@@ -26631,7 +27995,7 @@
       },
       "notes": "Card Back",
       "commanderArchetype": "Saheeli - Energy (Temur)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Starfleet Engineering",
@@ -28435,7 +29799,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Kaervek - Spellslinger (Mono-B)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 4,
@@ -28462,7 +29826,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Urza, Artifact Creatures (Esper)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 87,
@@ -28489,7 +29853,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Sauron - Aggro, Grixis Value, IP Theme (Mardu)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 87,
@@ -28516,7 +29880,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Olivia - Outlaws (Mardu)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 87,
@@ -28543,7 +29907,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Galea - Auras, Equipment (Bant)",
-      "aiUse": "46296.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 86,
@@ -28570,7 +29934,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Mishra - Aggro (Rakdos)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Mishra Steven Universe",
@@ -29601,7 +30965,7 @@
       },
       "notes": "",
       "commanderArchetype": "Magus Lucea Kane - X Spells (Temur)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 49,
@@ -29628,7 +30992,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Edgar - Vampire Typal (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 62,
@@ -29655,7 +31019,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Sin, Spira's Punishment - Sea Beasts, Tokens (Sultai)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Subnautica",
@@ -30818,7 +32182,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Atraxa - Superfriends (WUBG)",
-      "aiUse": "46296.0"
+      "aiUse": ""
     },
     {
       "id": "sword-art-online-kirito-asuna-3a819a8418",
@@ -30838,7 +32202,7 @@
       },
       "notes": "",
       "commanderArchetype": "Reyhan/Tymna - +1/+1 Counters, Lifegain (Abzan)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "SAO COmmision",
@@ -32001,7 +33365,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Satoru Umezawa - Ninja Typal (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 6,
@@ -32028,7 +33392,7 @@
       },
       "notes": "Decklist contains a playtest card but many alternate options are given to replace it. Tokens",
       "commanderArchetype": "Leonardo/April - Ninja Typal, Tokens (WUBRG)",
-      "aiUse": "46337.0"
+      "aiUse": ""
     },
     {
       "id": "the-last-of-us-f1794350d7",
@@ -32048,7 +33412,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Ellie/Joel - Aristocrats (Jund)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 60,
@@ -32075,7 +33439,7 @@
       },
       "notes": "Missing Stoneforge Mystic",
       "commanderArchetype": "Ardenn/Kodama East - Voltron (Selesnya)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "Commision Zelda",
@@ -33190,7 +34554,7 @@
       },
       "notes": "",
       "commanderArchetype": "Beluna - Adventures (Temur)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -33217,7 +34581,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Hei Bai - Shrines (WUBRG)",
-      "aiUse": "46348.0"
+      "aiUse": ""
     },
     {
       "id": "the-matrix-e299fc6c0a",
@@ -33237,7 +34601,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Marina Vendrell - Rooms (WUBRG)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "The Matrix",
@@ -33264,7 +34628,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Tom Bombadil - Sagas (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 8,
@@ -33291,7 +34655,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Muldrotha - Battlecruiser, Self-Mill (Sultai)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 77,
@@ -33318,7 +34682,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Maarika - Aggro, Voltron (Jund)",
-      "aiUse": "46265.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 76,
@@ -33345,7 +34709,7 @@
       },
       "notes": "Artist Credits in text file in Drive, Tokens",
       "commanderArchetype": "Massacre Girl - -1/-1 Counters (Mono-B)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 238,
@@ -33372,7 +34736,7 @@
       },
       "notes": "Tokens, Alt Arts, Sideboard Options",
       "commanderArchetype": "Hazezon - Landfall, Tokens (Naya)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 152,
@@ -33399,7 +34763,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Éowyn - Knight Typal (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 1,
@@ -33426,7 +34790,7 @@
       },
       "notes": "No decklist so adjust 24 basic lands as desired (I suggest 15 Swamps/9 Islands), Tokens",
       "commanderArchetype": "Wilhelt - Zombie Typal (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 6,
@@ -33453,7 +34817,7 @@
       },
       "notes": "Custom/Rule 0 Commanders (contains Sideboard replacements), Tokens",
       "commanderArchetype": "Custom Partners/Breya - Artifacts, IP Theme (WUBR)",
-      "aiUse": "46234.0",
+      "aiUse": "",
       "preview": {
         "provider": "Archidekt",
         "sourceDeckName": "The Wenclair Deck - Remastered",
@@ -34952,7 +36316,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Wolverine - +1/+1, Fight, Voltron (Gruul)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 51,
@@ -34979,7 +36343,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Hakbal - Merfolk Typal (Simic)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 116,
@@ -35006,7 +36370,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Raphael - Demon Typal (Rakdos)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 113,
@@ -35033,7 +36397,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Ur-Dragon - Dragon Typal (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 186,
@@ -35060,7 +36424,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Eowyn - Human Typal (Jeskai)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 154,
@@ -35087,7 +36451,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Lathril - Elf Typal (Golgari)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 132,
@@ -35114,7 +36478,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Umbris - Horror Typal (Dimir)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 112,
@@ -35141,7 +36505,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Zurgo Stormrender - Orc Typal (Mardu)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 146,
@@ -35168,7 +36532,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Avatar Aang - Ally Typal, Element Bending (WUBRG)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 198,
@@ -35195,7 +36559,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Sauron - Grixis Value (Grixis, duh)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 151,
@@ -35222,7 +36586,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Ur-Dragon - Dragon Typal (WUBRG)",
-      "aiUse": "46308.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 303,
@@ -35249,7 +36613,7 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Arna Kennerüd - Control, Equipment (Esper)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
         "totalImages": 109,
@@ -35276,7 +36640,7 @@
       },
       "notes": "Card Back, Tokens",
       "commanderArchetype": "Inalla - Wizard Typal (Grixis)",
-      "aiUse": "46207.0",
+      "aiUse": "",
       "customGallery": {
         "provider": "Ko-fi",
         "totalImages": 3,
@@ -35329,6 +36693,31 @@
         "url": "https://www.reddit.com/r/mpcproxies/s/r6ulLQRGtS"
       },
       "notes": "Basics (inc. Wastes) and couple of commander staples"
+    },
+    {
+      "id": "fate-grand-order-full-art-lands-bb10cce009",
+      "kind": "collection",
+      "theme": "Fate/Grand Order (Full Art Lands)",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/1e8t-X96nllKNyHNiF449YrvJOHBxH_tK?usp=sharing"
+      },
+      "decklist": {
+        "label": "",
+        "url": ""
+      },
+      "creator": {
+        "label": "Static_Citizen",
+        "url": "https://www.reddit.com/r/mpcproxies/s/z9igCFW33a"
+      },
+      "notes": "Fair warning from the creator, the art is pretty spicy/waifu-centric. Duals, Bondlands, Checklands, Fastlands, Shocklands and more. Card Back",
+      "customGallery": {
+        "provider": "Google Drive",
+        "totalImages": 172,
+        "partial": false,
+        "path": "./data/galleries/fate-grand-order-full-art-lands-bb10cce009.json",
+        "coverImage": "https://drive.google.com/thumbnail?id=1b6MCVbnqeH-H-RYenH9dgLzI4x4RMXpv&sz=w520"
+      }
     },
     {
       "id": "final-fantasy-scions-spellcraft-precon-upgrades-db56262bad",
