@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "venture-bros-5e8758e535",
     "fate-grand-order-4ed54cfcd1",
     "fate-grand-order-full-art-lands-bb10cce009",
     "outer-wilds-updated-f91630c18c",
     "lord-of-the-rings-f5c924cac4",
-    "final-fantasy-monsters-81604c9de5",
-    "final-fantasy-monsters-fbe772f9b3"
+    "final-fantasy-monsters-81604c9de5"
   ],
   "decks": [
     {
@@ -34717,6 +34717,26 @@
         "path": "./data/galleries/undertale-deltarune-24517ddf98.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1PVU65T6jJMMLRCB6e0-v8wpN1GBDO4vq&sz=w520"
       }
+    },
+    {
+      "id": "venture-bros-5e8758e535",
+      "kind": "deck",
+      "theme": "Venture Bros.",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/s/c6f8d95e18"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/iloZ6U2wdkKNnkP0myKkGA"
+      },
+      "creator": {
+        "label": "Henron Proxies",
+        "url": "https://www.reddit.com/r/mpcproxies/s/f53uN2XcaS"
+      },
+      "notes": "",
+      "commanderArchetype": "Doctor Doom - Villain Typal (Grixis)",
+      "aiUse": ""
     },
     {
       "id": "vocaloid-78abcefdab",
