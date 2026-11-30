@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "attack-on-titan-542c1840d2",
+    "attack-on-titan-7d3ac829dc",
+    "ranma-1-2-bb84fd4feb",
+    "skyrim-the-elder-scrolls-5a70b66fdc",
     "venture-bros-5e8758e535",
-    "fate-grand-order-4ed54cfcd1",
-    "fate-grand-order-full-art-lands-bb10cce009",
-    "outer-wilds-updated-f91630c18c",
-    "lord-of-the-rings-f5c924cac4",
-    "final-fantasy-monsters-81604c9de5"
+    "fate-grand-order-4ed54cfcd1"
   ],
   "decks": [
     {
@@ -192,9 +192,9 @@
       }
     },
     {
-      "id": "attack-on-titan-erin-ymir-2ac943a9b4",
+      "id": "attack-on-titan-542c1840d2",
       "kind": "deck",
-      "theme": "Attack on Titan (Erin/Ymir)",
+      "theme": "Attack on Titan",
       "deckSource": {
         "label": "Ko-Fi",
         "url": "https://ko-fi.com/s/63af4ebae2"
@@ -214,14 +214,14 @@
         "provider": "Ko-fi",
         "totalImages": 10,
         "partial": true,
-        "path": "./data/galleries/attack-on-titan-erin-ymir-2ac943a9b4.json",
+        "path": "./data/galleries/attack-on-titan-542c1840d2.json",
         "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/e7c43e11-ecd6-4a63-8c5e-a50f462c83fe_secret-lair-maker5.png"
       }
     },
     {
-      "id": "attack-on-titan-ymir-cc9edc6d5a",
+      "id": "attack-on-titan-7d3ac829dc",
       "kind": "deck",
-      "theme": "Attack on Titan (Ymir)",
+      "theme": "Attack on Titan",
       "deckSource": {
         "label": "Google Drive",
         "url": "https://drive.google.com/drive/folders/11-EiiN9ntMRqzYXG_wDBaCfiLb8KUYkX"
@@ -241,35 +241,8 @@
         "provider": "Google Drive",
         "totalImages": 58,
         "partial": false,
-        "path": "./data/galleries/attack-on-titan-ymir-cc9edc6d5a.json",
+        "path": "./data/galleries/attack-on-titan-7d3ac829dc.json",
         "coverImage": "https://drive.google.com/thumbnail?id=11rEWmHyp4y6AgAtGh_DuuXC6aXwKja4T&sz=w520"
-      }
-    },
-    {
-      "id": "avatar-the-last-airbender-3a338c12cb",
-      "kind": "deck",
-      "theme": "Avatar: The Last Airbender",
-      "deckSource": {
-        "label": "Ko-Fi",
-        "url": "https://ko-fi.com/s/f8def11cea"
-      },
-      "decklist": {
-        "label": "Moxfield",
-        "url": "https://moxfield.com/decks/U2Yvfggkd0m5QV5ier5YnQ"
-      },
-      "creator": {
-        "label": "DiceEmporiumGaming",
-        "url": "https://www.reddit.com/r/mpcproxies/comments/1w0f1l3/avatar_aang_elemental_frame_edh_pack/"
-      },
-      "notes": "Spare cards in the main folder",
-      "commanderArchetype": "Avatar Aang - Ally Typal, Element Bending (WUBRG)",
-      "aiUse": "",
-      "customGallery": {
-        "provider": "Ko-fi",
-        "totalImages": 1,
-        "partial": true,
-        "path": "./data/galleries/avatar-the-last-airbender-3a338c12cb.json",
-        "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/a280d9d0-1c5a-441b-8327-3b2b3f82a7d4_avatar.png"
       }
     },
     {
@@ -1481,6 +1454,33 @@
         "partial": false,
         "path": "./data/galleries/avatar-the-last-airbender-bb59e5f227.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1RO3naMnG5knotr0VeqVIgipQOpYO7Z8E&sz=w520"
+      }
+    },
+    {
+      "id": "avatar-the-last-airbender-3a338c12cb",
+      "kind": "deck",
+      "theme": "Avatar: The Last Airbender",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/s/f8def11cea"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/U2Yvfggkd0m5QV5ier5YnQ"
+      },
+      "creator": {
+        "label": "DiceEmporiumGaming",
+        "url": "https://www.reddit.com/r/mpcproxies/comments/1w0f1l3/avatar_aang_elemental_frame_edh_pack/"
+      },
+      "notes": "Spare cards in the main folder",
+      "commanderArchetype": "Avatar Aang - Ally Typal, Element Bending (WUBRG)",
+      "aiUse": "",
+      "customGallery": {
+        "provider": "Ko-fi",
+        "totalImages": 1,
+        "partial": true,
+        "path": "./data/galleries/avatar-the-last-airbender-3a338c12cb.json",
+        "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/a280d9d0-1c5a-441b-8327-3b2b3f82a7d4_avatar.png"
       }
     },
     {
@@ -3098,33 +3098,6 @@
       }
     },
     {
-      "id": "cyberpunk-2077-4000191bb1",
-      "kind": "deck",
-      "theme": "Cyberpunk 2077",
-      "deckSource": {
-        "label": "Google Drive",
-        "url": "https://drive.google.com/drive/folders/1yXzFZRKRwyzEM4sCDxRFxUwNDuFVbbjX"
-      },
-      "decklist": {
-        "label": "Moxfield",
-        "url": "https://moxfield.com/decks/e-2qF7lvyECBVUKMivGbAg"
-      },
-      "creator": {
-        "label": "Havsglimt",
-        "url": "https://www.reddit.com/r/mpcproxies/comments/1v68iak/complete_cyberpunk_2077_cyberware_enhancements/"
-      },
-      "notes": "Card Back, Tokens",
-      "commanderArchetype": "Cloud - Equipment, Voltron (Naya)",
-      "aiUse": "",
-      "customGallery": {
-        "provider": "Google Drive",
-        "totalImages": 82,
-        "partial": false,
-        "path": "./data/galleries/cyberpunk-2077-4000191bb1.json",
-        "coverImage": "https://drive.google.com/thumbnail?id=1EDdVAH8NRXVY8Fq5AO6VZVdAqVUMy3-W&sz=w520"
-      }
-    },
-    {
       "id": "cyberpunk-2077-a9dc6f4e9a",
       "kind": "deck",
       "theme": "Cyberpunk 2077",
@@ -3149,6 +3122,33 @@
         "partial": false,
         "path": "./data/galleries/cyberpunk-2077-a9dc6f4e9a.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1Cxu-8FX_jlahaXqTFn46b6pMoobUxnh7&sz=w520"
+      }
+    },
+    {
+      "id": "cyberpunk-2077-4000191bb1",
+      "kind": "deck",
+      "theme": "Cyberpunk 2077",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/1yXzFZRKRwyzEM4sCDxRFxUwNDuFVbbjX"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/e-2qF7lvyECBVUKMivGbAg"
+      },
+      "creator": {
+        "label": "Havsglimt",
+        "url": "https://www.reddit.com/r/mpcproxies/comments/1v68iak/complete_cyberpunk_2077_cyberware_enhancements/"
+      },
+      "notes": "Card Back, Tokens",
+      "commanderArchetype": "Cloud - Equipment, Voltron (Naya)",
+      "aiUse": "",
+      "customGallery": {
+        "provider": "Google Drive",
+        "totalImages": 82,
+        "partial": false,
+        "path": "./data/galleries/cyberpunk-2077-4000191bb1.json",
+        "coverImage": "https://drive.google.com/thumbnail?id=1EDdVAH8NRXVY8Fq5AO6VZVdAqVUMy3-W&sz=w520"
       }
     },
     {
@@ -9185,33 +9185,6 @@
       }
     },
     {
-      "id": "game-of-thrones-daenerys-c50f3ac5d3",
-      "kind": "deck",
-      "theme": "Game of Thrones (Daenerys)",
-      "deckSource": {
-        "label": "Ko-Fi",
-        "url": "https://ko-fi.com/post/A-Game-of-Thrones-The-blood-of-old-Valyria-FULL-E1E716SIS3"
-      },
-      "decklist": {
-        "label": "Moxfield",
-        "url": "https://moxfield.com/decks/LjdUr0iwk0WzULLN5-WH9g"
-      },
-      "creator": {
-        "label": "Apbeco",
-        "url": "https://www.reddit.com/r/mpcproxies/comments/1h3b40m/a_game_of_thrones_the_blood_of_old_valyria_full/"
-      },
-      "notes": "Card Back, Tokens",
-      "commanderArchetype": "Zurgo & Ojutai - Dragon Typal (Jeskai)",
-      "aiUse": "",
-      "customGallery": {
-        "provider": "Ko-fi",
-        "totalImages": 1,
-        "partial": true,
-        "path": "./data/galleries/game-of-thrones-daenerys-c50f3ac5d3.json",
-        "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/8e625572-86b4-49b0-8efc-78745b521542_slide1.jpg"
-      }
-    },
-    {
       "id": "game-of-thrones-daenerys-a367ea01a8",
       "kind": "deck",
       "theme": "Game of Thrones (Daenerys)",
@@ -10492,6 +10465,33 @@
         "partial": false,
         "path": "./data/galleries/game-of-thrones-daenerys-a367ea01a8.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1nv4ZPfqVc8hdBEznczB3XXBeD7q_l7Vq&sz=w520"
+      }
+    },
+    {
+      "id": "game-of-thrones-daenerys-c50f3ac5d3",
+      "kind": "deck",
+      "theme": "Game of Thrones (Daenerys)",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/post/A-Game-of-Thrones-The-blood-of-old-Valyria-FULL-E1E716SIS3"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/LjdUr0iwk0WzULLN5-WH9g"
+      },
+      "creator": {
+        "label": "Apbeco",
+        "url": "https://www.reddit.com/r/mpcproxies/comments/1h3b40m/a_game_of_thrones_the_blood_of_old_valyria_full/"
+      },
+      "notes": "Card Back, Tokens",
+      "commanderArchetype": "Zurgo & Ojutai - Dragon Typal (Jeskai)",
+      "aiUse": "",
+      "customGallery": {
+        "provider": "Ko-fi",
+        "totalImages": 1,
+        "partial": true,
+        "path": "./data/galleries/game-of-thrones-daenerys-c50f3ac5d3.json",
+        "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/8e625572-86b4-49b0-8efc-78745b521542_slide1.jpg"
       }
     },
     {
@@ -17391,33 +17391,6 @@
       }
     },
     {
-      "id": "metroid-dark-samus-b4a5ceb958",
-      "kind": "deck",
-      "theme": "Metroid (Dark Samus)",
-      "deckSource": {
-        "label": "Google Drive",
-        "url": "https://drive.google.com/drive/folders/1--yuNwnUtYBcKQpGqKz-wn7qK-nKdGP_"
-      },
-      "decklist": {
-        "label": "Moxfield",
-        "url": "https://moxfield.com/decks/lBxzse4hNUOXM8Y1FvFnYA"
-      },
-      "creator": {
-        "label": "Genobyl",
-        "url": "https://www.reddit.com/r/mpcproxies/comments/1b9h132/metroid_commander_altered_deck_captain_nghathrod/"
-      },
-      "notes": "Card Back, Tokens",
-      "commanderArchetype": "N'ghathrod - Horror Typal, Mill (Dimir)",
-      "aiUse": "",
-      "customGallery": {
-        "provider": "Google Drive",
-        "totalImages": 56,
-        "partial": false,
-        "path": "./data/galleries/metroid-dark-samus-b4a5ceb958.json",
-        "coverImage": "https://drive.google.com/thumbnail?id=1wMCz3EmqRU_lr-GlCk8v9SBaVbmSEl5T&sz=w520"
-      }
-    },
-    {
       "id": "metroid-dark-samus-f6425afe0b",
       "kind": "deck",
       "theme": "Metroid (Dark Samus)",
@@ -19001,6 +18974,33 @@
       }
     },
     {
+      "id": "metroid-dark-samus-b4a5ceb958",
+      "kind": "deck",
+      "theme": "Metroid (Dark Samus)",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/1--yuNwnUtYBcKQpGqKz-wn7qK-nKdGP_"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/lBxzse4hNUOXM8Y1FvFnYA"
+      },
+      "creator": {
+        "label": "Genobyl",
+        "url": "https://www.reddit.com/r/mpcproxies/comments/1b9h132/metroid_commander_altered_deck_captain_nghathrod/"
+      },
+      "notes": "Card Back, Tokens",
+      "commanderArchetype": "N'ghathrod - Horror Typal, Mill (Dimir)",
+      "aiUse": "",
+      "customGallery": {
+        "provider": "Google Drive",
+        "totalImages": 56,
+        "partial": false,
+        "path": "./data/galleries/metroid-dark-samus-b4a5ceb958.json",
+        "coverImage": "https://drive.google.com/thumbnail?id=1wMCz3EmqRU_lr-GlCk8v9SBaVbmSEl5T&sz=w520"
+      }
+    },
+    {
       "id": "metroid-samus-3b64003043",
       "kind": "deck",
       "theme": "Metroid (Samus)",
@@ -20317,26 +20317,6 @@
       }
     },
     {
-      "id": "naruto-5dc7ec37c1",
-      "kind": "deck",
-      "theme": "Naruto",
-      "deckSource": {
-        "label": "Ko-Fi",
-        "url": "https://ko-fi.com/s/79812e72b7"
-      },
-      "decklist": {
-        "label": "Moxfield",
-        "url": "https://moxfield.com/decks/nRAzWhotZ0iZo1TPLbgmrQ"
-      },
-      "creator": {
-        "label": "WhiteRabbitMTG",
-        "url": "https://www.reddit.com/r/mpcproxies/s/RV6rxQEbWr"
-      },
-      "notes": "",
-      "commanderArchetype": "Tazri - Activated Abilities (WUBRG)",
-      "aiUse": ""
-    },
-    {
       "id": "naruto-fafa442cc3",
       "kind": "deck",
       "theme": "Naruto",
@@ -20362,6 +20342,26 @@
         "path": "./data/galleries/naruto-fafa442cc3.json",
         "coverImage": "https://drive.google.com/thumbnail?id=17Mf_La1YxuuRuvxsUhdxiaeAakVg66y4&sz=w520"
       }
+    },
+    {
+      "id": "naruto-5dc7ec37c1",
+      "kind": "deck",
+      "theme": "Naruto",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/s/79812e72b7"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/nRAzWhotZ0iZo1TPLbgmrQ"
+      },
+      "creator": {
+        "label": "WhiteRabbitMTG",
+        "url": "https://www.reddit.com/r/mpcproxies/s/RV6rxQEbWr"
+      },
+      "notes": "",
+      "commanderArchetype": "Tazri - Activated Abilities (WUBRG)",
+      "aiUse": ""
     },
     {
       "id": "neon-genesis-evangelion-6dec271951",
@@ -25646,6 +25646,26 @@
       }
     },
     {
+      "id": "ranma-1-2-bb84fd4feb",
+      "kind": "deck",
+      "theme": "Ranma 1/2",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/s/74cf69f42e"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/M1QC3y6qF0mHGPkHSjnezQ"
+      },
+      "creator": {
+        "label": "Henron Proxies",
+        "url": "https://www.reddit.com/r/mpcproxies/s/cpKdM8rApA"
+      },
+      "notes": "",
+      "commanderArchetype": "Maarika - Aggro, Fights (Jund)",
+      "aiUse": ""
+    },
+    {
       "id": "re-zero-4680cff437",
       "kind": "deck",
       "theme": "Re:Zero",
@@ -26773,6 +26793,33 @@
         "partial": false,
         "path": "./data/galleries/simpsons-who-shot-mr-burns-5c8a9a2541.json",
         "coverImage": "https://drive.google.com/thumbnail?id=11b7RA6Y1WQtydk2UqRC1QssPZ-OO16mA&sz=w520"
+      }
+    },
+    {
+      "id": "skyrim-the-elder-scrolls-5a70b66fdc",
+      "kind": "deck",
+      "theme": "Skyrim (The Elder Scrolls)",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/u/0/folders/1CmGodWPWEQZa_URo2UI9xF6AUc7tXIfY"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/_NquwLPbOEejO1r-ub_6lQ"
+      },
+      "creator": {
+        "label": "Henron Proxies",
+        "url": "https://www.reddit.com/r/mpcproxies/s/hvc3SE4Bcr"
+      },
+      "notes": "",
+      "commanderArchetype": "Hei Bai - Shrines (WUBRG)",
+      "aiUse": "",
+      "customGallery": {
+        "provider": "Google Drive",
+        "totalImages": 182,
+        "partial": false,
+        "path": "./data/galleries/skyrim-the-elder-scrolls-5a70b66fdc.json",
+        "coverImage": "https://drive.google.com/thumbnail?id=1rjGzOkG4du5ps0OaewpCLqn_VPNtU6bf&sz=w520"
       }
     },
     {
@@ -33348,6 +33395,26 @@
       }
     },
     {
+      "id": "teenage-mutant-ninja-turtles-cf6a673dd1",
+      "kind": "deck",
+      "theme": "Teenage Mutant Ninja Turtles",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/s/9b139a7bb0"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/Ougf8dSBS02h8_agBTE4EQ"
+      },
+      "creator": {
+        "label": "DiceEmporiumGaming",
+        "url": "https://www.reddit.com/r/mpcproxies/s/xjLJMUrjo6"
+      },
+      "notes": "Decklist contains a playtest card but many alternate options are given to replace it. Tokens",
+      "commanderArchetype": "Leonardo/April - Ninja Typal, Tokens (WUBRG)",
+      "aiUse": ""
+    },
+    {
       "id": "teenage-mutant-ninja-turtles-d1a5c8ae24",
       "kind": "deck",
       "theme": "Teenage Mutant Ninja Turtles",
@@ -33373,26 +33440,6 @@
         "path": "./data/galleries/teenage-mutant-ninja-turtles-d1a5c8ae24.json",
         "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/4be2bfdc-2ed0-4e91-8259-e03557fc0cfa_promomainpage.png"
       }
-    },
-    {
-      "id": "teenage-mutant-ninja-turtles-cf6a673dd1",
-      "kind": "deck",
-      "theme": "Teenage Mutant Ninja Turtles",
-      "deckSource": {
-        "label": "Ko-Fi",
-        "url": "https://ko-fi.com/s/9b139a7bb0"
-      },
-      "decklist": {
-        "label": "Moxfield",
-        "url": "https://moxfield.com/decks/Ougf8dSBS02h8_agBTE4EQ"
-      },
-      "creator": {
-        "label": "DiceEmporiumGaming",
-        "url": "https://www.reddit.com/r/mpcproxies/s/xjLJMUrjo6"
-      },
-      "notes": "Decklist contains a playtest card but many alternate options are given to replace it. Tokens",
-      "commanderArchetype": "Leonardo/April - Ninja Typal, Tokens (WUBRG)",
-      "aiUse": ""
     },
     {
       "id": "the-last-of-us-f1794350d7",
