@@ -17,11 +17,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      artifact_id: ${{ steps.artifact.outputs.artifact_id }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -59,9 +58,55 @@ jobs:
         run: npm run build
 
       - name: Upload Pages artifact
+        id: artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Upload completion can precede visibility in the artifact listing API.
+      - name: Wait for Pages artifact discovery
+        uses: actions/github-script@v8
+        timeout-minutes: 2
+        env:
+          PAGES_ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+        with:
+          retries: 3
+          script: |
+            const artifactId = process.env.PAGES_ARTIFACT_ID;
+            if (!artifactId) {
+              throw new Error('The build did not return a Pages artifact ID.');
+            }
+            for (let attempt = 1; attempt <= 7; attempt++) {
+              const { data } = await github.rest.actions.listWorkflowRunArtifacts({
+                ...context.repo,
+                run_id: context.runId,
+                name: 'github-pages',
+                per_page: 100,
+              });
+              const artifact = data.artifacts.find(item =>
+                String(item.id) === artifactId && item.name === 'github-pages' && !item.expired
+              );
+              if (artifact) {
+                core.info(`Pages artifact ${artifactId} is available for deployment.`);
+                return;
+              }
+              if (attempt < 7) {
+                core.info(`Pages artifact is not visible yet (${attempt}/7); retrying in 10 seconds.`);
+                await new Promise(resolve => setTimeout(resolve, 10000));
+              }
+            }
+            throw new Error(`Pages artifact ${artifactId} was not discoverable after 7 checks.`);
 
       - name: Deploy to GitHub Pages
         id: deployment
