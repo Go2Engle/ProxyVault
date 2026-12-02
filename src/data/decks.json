@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "final-fantasy-lands-fec8b45a4e",
     "attack-on-titan-542c1840d2",
     "attack-on-titan-7d3ac829dc",
     "ranma-1-2-bb84fd4feb",
     "skyrim-the-elder-scrolls-5a70b66fdc",
-    "venture-bros-5e8758e535",
-    "fate-grand-order-4ed54cfcd1"
+    "venture-bros-5e8758e535"
   ],
   "decks": [
     {
@@ -36785,6 +36785,24 @@
         "path": "./data/galleries/fate-grand-order-full-art-lands-bb10cce009.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1b6MCVbnqeH-H-RYenH9dgLzI4x4RMXpv&sz=w520"
       }
+    },
+    {
+      "id": "final-fantasy-lands-fec8b45a4e",
+      "kind": "collection",
+      "theme": "Final Fantasy (Lands)",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/file/d/14qiOgNSB4HWMaohSRs1RjRCfx8sebFIr/view?usp=sharing"
+      },
+      "decklist": {
+        "label": "",
+        "url": ""
+      },
+      "creator": {
+        "label": "MoFroGT",
+        "url": "https://www.reddit.com/r/mpcproxies/s/Jr8FGPSA2B"
+      },
+      "notes": "Fetches, Shocks, Bondlands, Fastlands, Verges, and more"
     },
     {
       "id": "final-fantasy-scions-spellcraft-precon-upgrades-db56262bad",
