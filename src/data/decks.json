@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "naruto-2d060bf6b3",
     "final-fantasy-lands-fec8b45a4e",
     "attack-on-titan-542c1840d2",
     "attack-on-titan-7d3ac829dc",
     "ranma-1-2-bb84fd4feb",
-    "skyrim-the-elder-scrolls-5a70b66fdc",
-    "venture-bros-5e8758e535"
+    "skyrim-the-elder-scrolls-5a70b66fdc"
   ],
   "decks": [
     {
@@ -20364,6 +20364,33 @@
       "aiUse": ""
     },
     {
+      "id": "naruto-2d060bf6b3",
+      "kind": "deck",
+      "theme": "Naruto",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/u/0/folders/102y-ZjGy7FX7wzPWEeUM5cwsVCD52N9S"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/yHrkE4WS6Eiw3WqM_sQpLA"
+      },
+      "creator": {
+        "label": "Complex-Ad3903",
+        "url": "https://www.reddit.com/r/mpcproxies/s/x3TpjKFkw7"
+      },
+      "notes": "Missing Thrumming Stone and a couple of sideboard cards, Tokens",
+      "commanderArchetype": "Baylen - Hare Apparent (Naya)",
+      "aiUse": "",
+      "customGallery": {
+        "provider": "Google Drive",
+        "totalImages": 74,
+        "partial": false,
+        "path": "./data/galleries/naruto-2d060bf6b3.json",
+        "coverImage": "https://drive.google.com/thumbnail?id=1zlX2QnChlkdEHJHnyMy7CP_cMAayYRQ6&sz=w520"
+      }
+    },
+    {
       "id": "neon-genesis-evangelion-6dec271951",
       "kind": "deck",
       "theme": "Neon Genesis Evangelion",
@@ -26870,7 +26897,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 189,
+        "totalImages": 204,
         "partial": false,
         "path": "./data/galleries/solo-leveling-ce5a55d6cb.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1MvOTKbn51C3ueSBC9g-6aMiaa_qeHBuj&sz=w520"
