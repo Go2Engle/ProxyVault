@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 213,
+  "totalImages": 206,
   "partial": false,
   "images": [
     {
@@ -1045,55 +1045,6 @@
       "image": "https://drive.google.com/thumbnail?id=1lOF6QVviPLsdqWjyAmfpM9KCWlqmPmqj&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1lOF6QVviPLsdqWjyAmfpM9KCWlqmPmqj&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1lOF6QVviPLsdqWjyAmfpM9KCWlqmPmqj/view"
-    },
-    {
-      "id": "14HiqlECUvd5OIxTYa-syt5i4EyQ9wZn7",
-      "name": "Black Market Connections (The System’s Store).png",
-      "image": "https://drive.google.com/thumbnail?id=14HiqlECUvd5OIxTYa-syt5i4EyQ9wZn7&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=14HiqlECUvd5OIxTYa-syt5i4EyQ9wZn7&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/14HiqlECUvd5OIxTYa-syt5i4EyQ9wZn7/view"
-    },
-    {
-      "id": "1MpKGjMKtBdhOk0LoLgDAxfF3vGmH1Xvl",
-      "name": "Grave Pact (Courage of the Weak).png",
-      "image": "https://drive.google.com/thumbnail?id=1MpKGjMKtBdhOk0LoLgDAxfF3vGmH1Xvl&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1MpKGjMKtBdhOk0LoLgDAxfF3vGmH1Xvl&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1MpKGjMKtBdhOk0LoLgDAxfF3vGmH1Xvl/view"
-    },
-    {
-      "id": "1_ITcvMVtg67OGDYLl74gwd3sVxMXFHL6",
-      "name": "Necroduality (Shadow Extraction).png",
-      "image": "https://drive.google.com/thumbnail?id=1_ITcvMVtg67OGDYLl74gwd3sVxMXFHL6&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1_ITcvMVtg67OGDYLl74gwd3sVxMXFHL6&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1_ITcvMVtg67OGDYLl74gwd3sVxMXFHL6/view"
-    },
-    {
-      "id": "1PQRfFldcOANyXvApi3ANKbKCRKUZLX7J",
-      "name": "Phyrexian Arena (Penalty Zone).png",
-      "image": "https://drive.google.com/thumbnail?id=1PQRfFldcOANyXvApi3ANKbKCRKUZLX7J&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1PQRfFldcOANyXvApi3ANKbKCRKUZLX7J&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1PQRfFldcOANyXvApi3ANKbKCRKUZLX7J/view"
-    },
-    {
-      "id": "1SD_qPq_ZzDJ08A8DWVT7wAVbGEaqwSjw",
-      "name": "Rhystic Study (College Entrance Exam).png",
-      "image": "https://drive.google.com/thumbnail?id=1SD_qPq_ZzDJ08A8DWVT7wAVbGEaqwSjw&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1SD_qPq_ZzDJ08A8DWVT7wAVbGEaqwSjw&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1SD_qPq_ZzDJ08A8DWVT7wAVbGEaqwSjw/view"
-    },
-    {
-      "id": "1YqmhLTmZw9BUhE9IT-eMKimFfOvWVTSH",
-      "name": "Rooftop Storm (World of Eternal Slumber).png",
-      "image": "https://drive.google.com/thumbnail?id=1YqmhLTmZw9BUhE9IT-eMKimFfOvWVTSH&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1YqmhLTmZw9BUhE9IT-eMKimFfOvWVTSH&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1YqmhLTmZw9BUhE9IT-eMKimFfOvWVTSH/view"
-    },
-    {
-      "id": "1_pWrECIGaIhuOiD0JN9SHz7vC7SnKgVR",
-      "name": "Training Grounds (Battle Between Commanders).png",
-      "image": "https://drive.google.com/thumbnail?id=1_pWrECIGaIhuOiD0JN9SHz7vC7SnKgVR&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1_pWrECIGaIhuOiD0JN9SHz7vC7SnKgVR&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1_pWrECIGaIhuOiD0JN9SHz7vC7SnKgVR/view"
     },
     {
       "id": "1tHAT2AVuIf4nAmdXMKajP_4Efn6XT5Ph",

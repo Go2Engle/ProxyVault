@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "hollow-knight-silksong-hornet-f8ff51985c",
+    "hollow-knight-silksong-51ae251c70",
+    "pok-mon-c25f9ccbd6",
+    "pok-mon-8444e254bb",
     "naruto-2d060bf6b3",
-    "final-fantasy-lands-fec8b45a4e",
-    "attack-on-titan-542c1840d2",
-    "attack-on-titan-7d3ac829dc",
-    "ranma-1-2-bb84fd4feb",
-    "skyrim-the-elder-scrolls-5a70b66fdc"
+    "final-fantasy-lands-fec8b45a4e"
   ],
   "decks": [
     {
@@ -131,7 +131,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 303,
+        "totalImages": 252,
         "partial": true,
         "path": "./data/galleries/arcane-9444922da8.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1iiXhrAHmhp6ZFdb7KDVDSl-LnlHvAKcl&sz=w520"
@@ -185,7 +185,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 122,
+        "totalImages": 121,
         "partial": false,
         "path": "./data/galleries/arcane-league-of-legends-cac6de835f.json",
         "coverImage": "https://drive.google.com/thumbnail?id=10_JeOCj8kgHGewJ1YmbziUsipqauG6-S&sz=w520"
@@ -1504,7 +1504,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 105,
+        "totalImages": 99,
         "partial": false,
         "path": "./data/galleries/avatar-the-last-airbender-aang-a89f56fe42.json",
         "coverImage": "https://drive.google.com/thumbnail?id=10EQ3MfMN_8-50XIHogyMJqhqrd10UTdD&sz=w520"
@@ -3010,7 +3010,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 303,
+        "totalImages": 265,
         "partial": true,
         "path": "./data/galleries/code-geass-cc40bce6a9.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1iiXhrAHmhp6ZFdb7KDVDSl-LnlHvAKcl&sz=w520"
@@ -4530,7 +4530,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 96,
+        "totalImages": 81,
         "partial": false,
         "path": "./data/galleries/disney-pixar-heroes-06afffba26.json",
         "coverImage": "https://drive.google.com/thumbnail?id=19FohN8xQzRFW3-6A6TN2c3B-oeYvnbeA&sz=w520"
@@ -4611,7 +4611,7 @@
       "aiUse": "Yes",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 192,
+        "totalImages": 188,
         "partial": false,
         "path": "./data/galleries/dragonball-z-b576b0c1d8.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1uI__v65IsC0V3D4kMhtgd2DGuKvu7lWT&sz=w520"
@@ -7618,7 +7618,7 @@
       },
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 89,
+        "totalImages": 82,
         "partial": false,
         "path": "./data/galleries/fate-grand-order-4ed54cfcd1.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1_AOLFzs8N1K2IXZFSJWLVdSHgzpn5Q5P&sz=w520"
@@ -7665,7 +7665,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 157,
+        "totalImages": 79,
         "partial": false,
         "path": "./data/galleries/final-fantasy-dc115b27c4.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1ngU56sQJ7xksi_VQ7OpbZE4zA1-44Aj4&sz=w520"
@@ -7692,7 +7692,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 191,
+        "totalImages": 141,
         "partial": false,
         "path": "./data/galleries/final-fantasy-989ab58f27.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1GhdtOkp-Oxuxws9GUppQqTv5VNNtu9bO&sz=w520"
@@ -7719,7 +7719,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 215,
+        "totalImages": 130,
         "partial": false,
         "path": "./data/galleries/final-fantasy-monsters-81604c9de5.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1QYIPcJPjx6UwCJymqqxMTdfnWinOXhNM&sz=w520"
@@ -13102,7 +13102,7 @@
       },
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 71,
+        "totalImages": 49,
         "partial": false,
         "path": "./data/galleries/happy-tree-friends-2731ae12ef.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1ADzW6nqEgyGKkeghNAD6KbYiMwBfMhN-&sz=w520"
@@ -13136,9 +13136,9 @@
       }
     },
     {
-      "id": "hollow-knight-hornet-78d786b325",
+      "id": "hollow-knight-silksong-hornet-f8ff51985c",
       "kind": "deck",
-      "theme": "Hollow Knight (Hornet)",
+      "theme": "Hollow Knight: Silksong (Hornet)",
       "deckSource": {
         "label": "Ko-Fi",
         "url": "https://ko-fi.com/s/c982797f2b"
@@ -13158,9 +13158,29 @@
         "provider": "Ko-fi",
         "totalImages": 5,
         "partial": true,
-        "path": "./data/galleries/hollow-knight-hornet-78d786b325.json",
+        "path": "./data/galleries/hollow-knight-silksong-hornet-f8ff51985c.json",
         "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/5f341721-e23e-488c-acaa-e5c9ca7e49a0_promoorange.png"
       }
+    },
+    {
+      "id": "hollow-knight-silksong-51ae251c70",
+      "kind": "deck",
+      "theme": "Hollow Knight: Silksong",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/16GnQy8T-kcFy74ir-emskL-dtpiONLiT?usp=sharing"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/XKT8Enf3P0-SBFUHaow91A"
+      },
+      "creator": {
+        "label": "Charfra",
+        "url": "https://www.reddit.com/r/magicproxies/s/84zihhcC6C"
+      },
+      "notes": "",
+      "commanderArchetype": "Akiri - Voltron (Boros)",
+      "aiUse": ""
     },
     {
       "id": "homestuck-doc-scratch-a821ed2ceb",
@@ -14468,7 +14488,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 58,
+        "totalImages": 55,
         "partial": false,
         "path": "./data/galleries/league-of-legends-lux-star-guardians-745a5def63.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1Fcm5LAyj2B8nCBiTDmzEpNe668tUOePV&sz=w520"
@@ -18967,7 +18987,7 @@
       },
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 244,
+        "totalImages": 226,
         "partial": false,
         "path": "./data/galleries/metroid-dark-samus-f6425afe0b.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1bzI8TnDvE2rpfLaUwZJIXKGOu7ByHjTh&sz=w520"
@@ -19021,7 +19041,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 280,
+        "totalImages": 271,
         "partial": false,
         "path": "./data/galleries/metroid-samus-3b64003043.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1p3CTW-pmC6lV8_mICu7xW4ujY-3NjIgT&sz=w520"
@@ -19075,7 +19095,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 269,
+        "totalImages": 261,
         "partial": false,
         "path": "./data/galleries/monster-hunter-temur-roar-precon-9c37e5d2ab.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1Ou6Yjz2LIErY8KY3lItQnQAtIVhagUQH&sz=w520"
@@ -20384,7 +20404,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 74,
+        "totalImages": 62,
         "partial": false,
         "path": "./data/galleries/naruto-2d060bf6b3.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1zlX2QnChlkdEHJHnyMy7CP_cMAayYRQ6&sz=w520"
@@ -20566,7 +20586,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 235,
+        "totalImages": 183,
         "partial": false,
         "path": "./data/galleries/one-piece-navy-cdd2d2cc42.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1-Bzzc3el75qLvL_4lzmFZQzipSsiaBB3&sz=w520"
@@ -24222,7 +24242,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 128,
+        "totalImages": 112,
         "partial": false,
         "path": "./data/galleries/persona-4-880ac5e66d.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1r68Ibxzqi4Nm5JS82YM_HIb57BTz03pU&sz=w520"
@@ -24330,6 +24350,33 @@
       }
     },
     {
+      "id": "pok-mon-c25f9ccbd6",
+      "kind": "deck",
+      "theme": "Pokémon",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/1nf0iIXhaWasNytWlO18WrXgPHmNJixYc?usp=sharing"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/aFt1Y-CStUObdBd31oGDlw"
+      },
+      "creator": {
+        "label": "Poke_Hybrids",
+        "url": "https://www.reddit.com/r/mpcproxies/s/YgLAAUXspS"
+      },
+      "notes": "Tokens, Sideboard",
+      "commanderArchetype": "Runo Stromkirk - Sea Monsters (Dimir)",
+      "aiUse": "",
+      "customGallery": {
+        "provider": "Google Drive",
+        "totalImages": 61,
+        "partial": false,
+        "path": "./data/galleries/pok-mon-c25f9ccbd6.json",
+        "coverImage": "https://drive.google.com/thumbnail?id=1ZGWDwbwmYuYcqPX4kpd6Itkoi12-klz1&sz=w520"
+      }
+    },
+    {
       "id": "pok-mon-cynthia-aff7467d7e",
       "kind": "deck",
       "theme": "Pokémon (Cynthia)",
@@ -24357,9 +24404,9 @@
       }
     },
     {
-      "id": "pok-mon-pok-mon-breeder-6ac2766e4c",
+      "id": "pok-mon-8444e254bb",
       "kind": "deck",
-      "theme": "Pokémon (Pokémon Breeder)",
+      "theme": "Pokémon",
       "deckSource": {
         "label": "Imgur",
         "url": "https://imgur.com/gallery/pokemon-proxy-mtg-11VnWgu"
@@ -24379,7 +24426,7 @@
         "provider": "Imgur",
         "totalImages": 89,
         "partial": false,
-        "path": "./data/galleries/pok-mon-pok-mon-breeder-6ac2766e4c.json",
+        "path": "./data/galleries/pok-mon-8444e254bb.json",
         "coverImage": "https://i.imgur.com/g75Q4jZh.png"
       }
     },
@@ -25639,7 +25686,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 90,
+        "totalImages": 52,
         "partial": false,
         "path": "./data/galleries/power-rangers-tommy-8c4dc24a02.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1HWeLh-JvUzALyiG5y5zocBloiAyauwiU&sz=w520"
@@ -25713,7 +25760,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 107,
+        "totalImages": 100,
         "partial": false,
         "path": "./data/galleries/re-zero-4680cff437.json",
         "coverImage": "https://drive.google.com/thumbnail?id=16ZmJWmR9UBnnYg-Nkbc4J0nUwfFzu7tD&sz=w520"
@@ -26789,7 +26836,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 219,
+        "totalImages": 147,
         "partial": false,
         "path": "./data/galleries/simpsons-steamed-hams-76f48c3d28.json",
         "coverImage": "https://drive.google.com/thumbnail?id=11b7RA6Y1WQtydk2UqRC1QssPZ-OO16mA&sz=w520"
@@ -26843,7 +26890,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 182,
+        "totalImages": 174,
         "partial": false,
         "path": "./data/galleries/skyrim-the-elder-scrolls-5a70b66fdc.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1rjGzOkG4du5ps0OaewpCLqn_VPNtU6bf&sz=w520"
@@ -26897,7 +26944,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 213,
+        "totalImages": 206,
         "partial": false,
         "path": "./data/galleries/solo-leveling-ce5a55d6cb.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1MvOTKbn51C3ueSBC9g-6aMiaa_qeHBuj&sz=w520"
@@ -36386,7 +36433,7 @@
       },
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 165,
+        "totalImages": 137,
         "partial": false,
         "path": "./data/galleries/wednesday-netflix-the-addams-family-401ae24528.json",
         "coverImage": "https://drive.google.com/thumbnail?id=11TUpyB4mOyjkVXUB2W5FQhigDMdvQV1A&sz=w520"
@@ -36467,7 +36514,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 113,
+        "totalImages": 63,
         "partial": false,
         "path": "./data/galleries/world-of-warcraft-burning-legion-d450e3f801.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1L9JOrmz1iX5-1cRn5Q10ZJLGJqiX_hmX&sz=w520"
@@ -36629,7 +36676,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 198,
+        "totalImages": 16,
         "partial": false,
         "path": "./data/galleries/world-of-warcraft-the-earthen-ring-9e9cae5da3.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1N7xHhyWRRkzzhuoxcf1lu-rbMgx4CxN4&sz=w520"
@@ -36683,7 +36730,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 303,
+        "totalImages": 250,
         "partial": true,
         "path": "./data/galleries/yu-gi-oh-dragons-2085ae4272.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1iiXhrAHmhp6ZFdb7KDVDSl-LnlHvAKcl&sz=w520"
@@ -36710,7 +36757,7 @@
       "aiUse": "",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 109,
+        "totalImages": 108,
         "partial": false,
         "path": "./data/galleries/yu-gi-oh-dragunity-c8195a6cc6.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1zG0U7Kg1p9r1DP-WZPAgVZFbF9QyJL0C&sz=w520"
@@ -36807,10 +36854,10 @@
       "notes": "Fair warning from the creator, the art is pretty spicy/waifu-centric. Duals, Bondlands, Checklands, Fastlands, Shocklands and more. Card Back",
       "customGallery": {
         "provider": "Google Drive",
-        "totalImages": 172,
+        "totalImages": 162,
         "partial": false,
         "path": "./data/galleries/fate-grand-order-full-art-lands-bb10cce009.json",
-        "coverImage": "https://drive.google.com/thumbnail?id=1b6MCVbnqeH-H-RYenH9dgLzI4x4RMXpv&sz=w520"
+        "coverImage": "https://drive.google.com/thumbnail?id=1245ltCuZBa6XctLDAeX7HUN7L-RUwhG-&sz=w520"
       }
     },
     {

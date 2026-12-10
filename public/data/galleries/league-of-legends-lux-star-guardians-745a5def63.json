@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 58,
+  "totalImages": 55,
   "partial": false,
   "images": [
     {
@@ -331,27 +331,6 @@
       "image": "https://drive.google.com/thumbnail?id=11CCxDpTAsujJTYOyBePqG8F5lFs28iSQ&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=11CCxDpTAsujJTYOyBePqG8F5lFs28iSQ&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/11CCxDpTAsujJTYOyBePqG8F5lFs28iSQ/view"
-    },
-    {
-      "id": "1zGBtry7_JNN4qqxwuVtK1ZSQSQ9HZjbG",
-      "name": "8.1 Black Sun’s Zenith (Soul Shackles).png",
-      "image": "https://drive.google.com/thumbnail?id=1zGBtry7_JNN4qqxwuVtK1ZSQSQ9HZjbG&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1zGBtry7_JNN4qqxwuVtK1ZSQSQ9HZjbG&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1zGBtry7_JNN4qqxwuVtK1ZSQSQ9HZjbG/view"
-    },
-    {
-      "id": "18T4RF7c4LX-HEDtoGG-UMNr5q6A8fNoS",
-      "name": "20.2 Mana Drain (Call to Aid).png",
-      "image": "https://drive.google.com/thumbnail?id=18T4RF7c4LX-HEDtoGG-UMNr5q6A8fNoS&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=18T4RF7c4LX-HEDtoGG-UMNr5q6A8fNoS&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/18T4RF7c4LX-HEDtoGG-UMNr5q6A8fNoS/view"
-    },
-    {
-      "id": "1i_WYflm8Rkm3cFJuY0aqyxiG2Dd2Wjt9",
-      "name": "44.1 Boseiju, Who Endures (Kiiso, Countryside Town).png",
-      "image": "https://drive.google.com/thumbnail?id=1i_WYflm8Rkm3cFJuY0aqyxiG2Dd2Wjt9&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1i_WYflm8Rkm3cFJuY0aqyxiG2Dd2Wjt9&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1i_WYflm8Rkm3cFJuY0aqyxiG2Dd2Wjt9/view"
     },
     {
       "id": "1bkalRjgi7ye7LXC4vmc7zLU5-6Qj6lLm",

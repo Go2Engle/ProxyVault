@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 105,
+  "totalImages": 99,
   "partial": false,
   "images": [
     {
@@ -401,48 +401,6 @@
       "image": "https://drive.google.com/thumbnail?id=1zhCv33KfDgROoMZ-NEK7fsbnHpUB8cdL&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1zhCv33KfDgROoMZ-NEK7fsbnHpUB8cdL&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1zhCv33KfDgROoMZ-NEK7fsbnHpUB8cdL/view"
-    },
-    {
-      "id": "1pH7RpUW5RiYxTLlrdI6JdjfLVI1fT-g9",
-      "name": "Blade Historian (Master Piandao).png",
-      "image": "https://drive.google.com/thumbnail?id=1pH7RpUW5RiYxTLlrdI6JdjfLVI1fT-g9&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1pH7RpUW5RiYxTLlrdI6JdjfLVI1fT-g9&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1pH7RpUW5RiYxTLlrdI6JdjfLVI1fT-g9/view"
-    },
-    {
-      "id": "1nepHHqLy1xaQhRzrJMvI-OLhEiXv4lAx",
-      "name": "Daxos of Meletis (Sokka, Watertribe Chief).png",
-      "image": "https://drive.google.com/thumbnail?id=1nepHHqLy1xaQhRzrJMvI-OLhEiXv4lAx&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1nepHHqLy1xaQhRzrJMvI-OLhEiXv4lAx&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1nepHHqLy1xaQhRzrJMvI-OLhEiXv4lAx/view"
-    },
-    {
-      "id": "1THYY2xxw8fBG-FL5tq9YQ5qLv3EYPCbF",
-      "name": "Expressive Iteration (The Dancing Dragon).png",
-      "image": "https://drive.google.com/thumbnail?id=1THYY2xxw8fBG-FL5tq9YQ5qLv3EYPCbF&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1THYY2xxw8fBG-FL5tq9YQ5qLv3EYPCbF&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1THYY2xxw8fBG-FL5tq9YQ5qLv3EYPCbF/view"
-    },
-    {
-      "id": "1emlcqcgxpYIm2Ifc0V2HuF1Oi90VfXLw",
-      "name": "Jeskai Ascendancy (Team Avatar).png",
-      "image": "https://drive.google.com/thumbnail?id=1emlcqcgxpYIm2Ifc0V2HuF1Oi90VfXLw&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1emlcqcgxpYIm2Ifc0V2HuF1Oi90VfXLw&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1emlcqcgxpYIm2Ifc0V2HuF1Oi90VfXLw/view"
-    },
-    {
-      "id": "1WT9qV4tVOvBND3sVvAvEzlDG25-IcvCa",
-      "name": "Taigam, Ojutai Master (Aang, Awakened Avatar).png",
-      "image": "https://drive.google.com/thumbnail?id=1WT9qV4tVOvBND3sVvAvEzlDG25-IcvCa&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1WT9qV4tVOvBND3sVvAvEzlDG25-IcvCa&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1WT9qV4tVOvBND3sVvAvEzlDG25-IcvCa/view"
-    },
-    {
-      "id": "1hIqxwnplCJ65Kl-g-ac63HIx44xRdR5X",
-      "name": "Whirlwind of Thought.png",
-      "image": "https://drive.google.com/thumbnail?id=1hIqxwnplCJ65Kl-g-ac63HIx44xRdR5X&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1hIqxwnplCJ65Kl-g-ac63HIx44xRdR5X&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1hIqxwnplCJ65Kl-g-ac63HIx44xRdR5X/view"
     },
     {
       "id": "1sL16UfN0HLznVfIGfqNelLS979P_WcHC",

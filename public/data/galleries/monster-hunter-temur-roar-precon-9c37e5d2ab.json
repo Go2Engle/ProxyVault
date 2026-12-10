@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 269,
+  "totalImages": 261,
   "partial": false,
   "images": [
     {
@@ -410,48 +410,6 @@
       "sourceUrl": "https://drive.google.com/file/d/1i1a3y3MPK_xNIx5Jd6acOtwnRzzf4_Rh/view"
     },
     {
-      "id": "1nH8QC3Ev8ggMaJsnRdyDw4J4Hptiy7Vl",
-      "name": "Beast Within.png",
-      "image": "https://drive.google.com/thumbnail?id=1nH8QC3Ev8ggMaJsnRdyDw4J4Hptiy7Vl&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1nH8QC3Ev8ggMaJsnRdyDw4J4Hptiy7Vl&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1nH8QC3Ev8ggMaJsnRdyDw4J4Hptiy7Vl/view"
-    },
-    {
-      "id": "1oQcHqQ4OHc1sbVvkAR2lb49JU9ZJiz4a",
-      "name": "Chaos Warp.png",
-      "image": "https://drive.google.com/thumbnail?id=1oQcHqQ4OHc1sbVvkAR2lb49JU9ZJiz4a&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1oQcHqQ4OHc1sbVvkAR2lb49JU9ZJiz4a&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1oQcHqQ4OHc1sbVvkAR2lb49JU9ZJiz4a/view"
-    },
-    {
-      "id": "1XdSFMq4s58Hap8e2-5cbWlt61qSU9xcN",
-      "name": "Draconic Lore.png",
-      "image": "https://drive.google.com/thumbnail?id=1XdSFMq4s58Hap8e2-5cbWlt61qSU9xcN&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1XdSFMq4s58Hap8e2-5cbWlt61qSU9xcN&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1XdSFMq4s58Hap8e2-5cbWlt61qSU9xcN/view"
-    },
-    {
-      "id": "1SYjZwFZoClfzY9clUsw-WIkiMm2Wskub",
-      "name": "Rapid Hybridization.png",
-      "image": "https://drive.google.com/thumbnail?id=1SYjZwFZoClfzY9clUsw-WIkiMm2Wskub&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1SYjZwFZoClfzY9clUsw-WIkiMm2Wskub&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1SYjZwFZoClfzY9clUsw-WIkiMm2Wskub/view"
-    },
-    {
-      "id": "1mot9DbZe0MsfVnyWrF7uxtTEt5g2LMzE",
-      "name": "Reality Shift.png",
-      "image": "https://drive.google.com/thumbnail?id=1mot9DbZe0MsfVnyWrF7uxtTEt5g2LMzE&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1mot9DbZe0MsfVnyWrF7uxtTEt5g2LMzE&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1mot9DbZe0MsfVnyWrF7uxtTEt5g2LMzE/view"
-    },
-    {
-      "id": "15HK0JI85_N2Pv9ljAAUx7qTX6UxiuN_k",
-      "name": "Spit Flame.png",
-      "image": "https://drive.google.com/thumbnail?id=15HK0JI85_N2Pv9ljAAUx7qTX6UxiuN_k&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=15HK0JI85_N2Pv9ljAAUx7qTX6UxiuN_k&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/15HK0JI85_N2Pv9ljAAUx7qTX6UxiuN_k/view"
-    },
-    {
       "id": "1_QRwo87gECaYP-LgV-UNdXwwi2uS82MX",
       "name": "Bountiful Landscape.png",
       "image": "https://drive.google.com/thumbnail?id=1_QRwo87gECaYP-LgV-UNdXwwi2uS82MX&sz=w1600",
@@ -772,20 +730,6 @@
       "image": "https://drive.google.com/thumbnail?id=1FfN9EqgMvmAe9qzhgAuupMbpO9xDbCUi&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1FfN9EqgMvmAe9qzhgAuupMbpO9xDbCUi&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1FfN9EqgMvmAe9qzhgAuupMbpO9xDbCUi/view"
-    },
-    {
-      "id": "1qXI-IxU7lYVzDwTm61AMtMuNR4wqTSlt",
-      "name": "ToC alt.png",
-      "image": "https://drive.google.com/thumbnail?id=1qXI-IxU7lYVzDwTm61AMtMuNR4wqTSlt&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1qXI-IxU7lYVzDwTm61AMtMuNR4wqTSlt&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1qXI-IxU7lYVzDwTm61AMtMuNR4wqTSlt/view"
-    },
-    {
-      "id": "1QKozQJU5Nmx2nH50J7S5aoJEyhMlnbq0",
-      "name": "ToI Alt.png",
-      "image": "https://drive.google.com/thumbnail?id=1QKozQJU5Nmx2nH50J7S5aoJEyhMlnbq0&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1QKozQJU5Nmx2nH50J7S5aoJEyhMlnbq0&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1QKozQJU5Nmx2nH50J7S5aoJEyhMlnbq0/view"
     },
     {
       "id": "12fCX40K0j8bSv8zA5HNz5KtqPpBNb-zb",

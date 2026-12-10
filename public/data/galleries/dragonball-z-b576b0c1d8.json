@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 192,
+  "totalImages": 188,
   "partial": false,
   "images": [
     {
@@ -543,20 +543,6 @@
       "sourceUrl": "https://drive.google.com/file/d/16EwqOco_NbASV_qMeleywpC-Lh2UfOoP/view"
     },
     {
-      "id": "1hTq_6T2MIeJkqwv4C5kr-KOe6GnaA7Zv",
-      "name": "Clue Token.png",
-      "image": "https://drive.google.com/thumbnail?id=1hTq_6T2MIeJkqwv4C5kr-KOe6GnaA7Zv&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1hTq_6T2MIeJkqwv4C5kr-KOe6GnaA7Zv&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1hTq_6T2MIeJkqwv4C5kr-KOe6GnaA7Zv/view"
-    },
-    {
-      "id": "1sX0Qvz_UDS2vJtLExha5wzIkzr5MJawk",
-      "name": "Forensic Gadgeteer.png",
-      "image": "https://drive.google.com/thumbnail?id=1sX0Qvz_UDS2vJtLExha5wzIkzr5MJawk&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1sX0Qvz_UDS2vJtLExha5wzIkzr5MJawk&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1sX0Qvz_UDS2vJtLExha5wzIkzr5MJawk/view"
-    },
-    {
       "id": "117ZLMvkv4jobcJb2IRsQSSwm1bOPW3Cv",
       "name": "isl 20&21.png",
       "image": "https://drive.google.com/thumbnail?id=117ZLMvkv4jobcJb2IRsQSSwm1bOPW3Cv&sz=w1600",
@@ -632,20 +618,6 @@
       "image": "https://drive.google.com/thumbnail?id=15kxtAb9QDCaE0dL_wWrFiokApcWD-FZK&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=15kxtAb9QDCaE0dL_wWrFiokApcWD-FZK&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/15kxtAb9QDCaE0dL_wWrFiokApcWD-FZK/view"
-    },
-    {
-      "id": "1D_IohapceqS2Q4iQGk8D_GsgJb9Xl87h",
-      "name": "Construct token - Jan Jansen.png",
-      "image": "https://drive.google.com/thumbnail?id=1D_IohapceqS2Q4iQGk8D_GsgJb9Xl87h&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1D_IohapceqS2Q4iQGk8D_GsgJb9Xl87h&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1D_IohapceqS2Q4iQGk8D_GsgJb9Xl87h/view"
-    },
-    {
-      "id": "1a4XMMWQQ3xuWnZKFP4AdxClTTM1dvDun",
-      "name": "Jan Jansen, Chaos Crafter.png",
-      "image": "https://drive.google.com/thumbnail?id=1a4XMMWQQ3xuWnZKFP4AdxClTTM1dvDun&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1a4XMMWQQ3xuWnZKFP4AdxClTTM1dvDun&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1a4XMMWQQ3xuWnZKFP4AdxClTTM1dvDun/view"
     },
     {
       "id": "1z-_7EhUhBwYLo48XRoaq0wyjrNyWcPkv",

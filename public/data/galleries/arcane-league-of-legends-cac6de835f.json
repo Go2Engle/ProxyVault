@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 122,
+  "totalImages": 121,
   "partial": false,
   "images": [
     {
@@ -415,13 +415,6 @@
       "image": "https://drive.google.com/thumbnail?id=1ZMZwrOilFed5f-ljg6JmMWovQrT6Hn2R&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1ZMZwrOilFed5f-ljg6JmMWovQrT6Hn2R&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1ZMZwrOilFed5f-ljg6JmMWovQrT6Hn2R/view"
-    },
-    {
-      "id": "1n9Zd9J-aKhrzxXhBO0h8Vcnn6R_UWenL",
-      "name": "cardback_arcane.png",
-      "image": "https://drive.google.com/thumbnail?id=1n9Zd9J-aKhrzxXhBO0h8Vcnn6R_UWenL&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1n9Zd9J-aKhrzxXhBO0h8Vcnn6R_UWenL&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1n9Zd9J-aKhrzxXhBO0h8Vcnn6R_UWenL/view"
     },
     {
       "id": "13LPsZPpSWtyYdpO9shS5Senp_4WOUQpc",

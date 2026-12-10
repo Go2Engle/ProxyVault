@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 89,
+  "totalImages": 82,
   "partial": false,
   "images": [
     {
@@ -16,55 +16,6 @@
       "image": "https://drive.google.com/thumbnail?id=1O9iRBHpXHzokI9RDMS57HIq-_GmvFycA&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1O9iRBHpXHzokI9RDMS57HIq-_GmvFycA&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1O9iRBHpXHzokI9RDMS57HIq-_GmvFycA/view"
-    },
-    {
-      "id": "1kQ6aQGjFrzVeFULm3PTNxdEEo-O9RD1X",
-      "name": "019Ea da vinci emblem.png",
-      "image": "https://drive.google.com/thumbnail?id=1kQ6aQGjFrzVeFULm3PTNxdEEo-O9RD1X&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1kQ6aQGjFrzVeFULm3PTNxdEEo-O9RD1X&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1kQ6aQGjFrzVeFULm3PTNxdEEo-O9RD1X/view"
-    },
-    {
-      "id": "13xgpLjTZuOzr8rbRY0snA5D2rMO6CLGd",
-      "name": "022Ea lukka emblem.png",
-      "image": "https://drive.google.com/thumbnail?id=13xgpLjTZuOzr8rbRY0snA5D2rMO6CLGd&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=13xgpLjTZuOzr8rbRY0snA5D2rMO6CLGd&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/13xgpLjTZuOzr8rbRY0snA5D2rMO6CLGd/view"
-    },
-    {
-      "id": "1QhVWwAMZGVrZ8Zsvu3YfHCjGS0TOF8W2",
-      "name": "049Ea tezzeret emblem.png",
-      "image": "https://drive.google.com/thumbnail?id=1QhVWwAMZGVrZ8Zsvu3YfHCjGS0TOF8W2&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1QhVWwAMZGVrZ8Zsvu3YfHCjGS0TOF8W2&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1QhVWwAMZGVrZ8Zsvu3YfHCjGS0TOF8W2/view"
-    },
-    {
-      "id": "1rERlF37gjZ3ZApdaVLWn7K8GBNF7aNU2",
-      "name": "053Ea elspeth emblem.png",
-      "image": "https://drive.google.com/thumbnail?id=1rERlF37gjZ3ZApdaVLWn7K8GBNF7aNU2&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1rERlF37gjZ3ZApdaVLWn7K8GBNF7aNU2&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1rERlF37gjZ3ZApdaVLWn7K8GBNF7aNU2/view"
-    },
-    {
-      "id": "1K_q0zHu_9VsXWDoeTONN4D2XGkNYuiqd",
-      "name": "057Ea narset emblem.png",
-      "image": "https://drive.google.com/thumbnail?id=1K_q0zHu_9VsXWDoeTONN4D2XGkNYuiqd&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1K_q0zHu_9VsXWDoeTONN4D2XGkNYuiqd&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1K_q0zHu_9VsXWDoeTONN4D2XGkNYuiqd/view"
-    },
-    {
-      "id": "1WpeD1GgvOYSU1gNM3sa1cYyEgqv9h2e3",
-      "name": "058Ea teferi emblem.png",
-      "image": "https://drive.google.com/thumbnail?id=1WpeD1GgvOYSU1gNM3sa1cYyEgqv9h2e3&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1WpeD1GgvOYSU1gNM3sa1cYyEgqv9h2e3&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1WpeD1GgvOYSU1gNM3sa1cYyEgqv9h2e3/view"
-    },
-    {
-      "id": "1ADvmFYIgJUOXfka6Au8LqUsuUA9zCWVD",
-      "name": "066Ea teferi emblem.png",
-      "image": "https://drive.google.com/thumbnail?id=1ADvmFYIgJUOXfka6Au8LqUsuUA9zCWVD&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1ADvmFYIgJUOXfka6Au8LqUsuUA9zCWVD&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1ADvmFYIgJUOXfka6Au8LqUsuUA9zCWVD/view"
     },
     {
       "id": "1pWv7p1JDFoBhAKrL9uHlMT-pg4qcS-uU",

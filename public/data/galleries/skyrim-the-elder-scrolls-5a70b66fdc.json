@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 182,
+  "totalImages": 174,
   "partial": false,
   "images": [
     {
@@ -1213,62 +1213,6 @@
       "image": "https://drive.google.com/thumbnail?id=1_LWYg4HKp5tTVVtavmvywBBM5MlqoUCw&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1_LWYg4HKp5tTVVtavmvywBBM5MlqoUCw&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1_LWYg4HKp5tTVVtavmvywBBM5MlqoUCw/view"
-    },
-    {
-      "id": "1gmJ1tLVFvsrhN0oMzabkXIjc_91DSKB_",
-      "name": "Aang’s Journey (Treasure Map).png",
-      "image": "https://drive.google.com/thumbnail?id=1gmJ1tLVFvsrhN0oMzabkXIjc_91DSKB_&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1gmJ1tLVFvsrhN0oMzabkXIjc_91DSKB_&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1gmJ1tLVFvsrhN0oMzabkXIjc_91DSKB_/view"
-    },
-    {
-      "id": "1SL9KZ9_1wdNIT5n8pdeDsomPS60vSGpm",
-      "name": "Commune with Spirits (The Night Mother Calls).png",
-      "image": "https://drive.google.com/thumbnail?id=1SL9KZ9_1wdNIT5n8pdeDsomPS60vSGpm&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1SL9KZ9_1wdNIT5n8pdeDsomPS60vSGpm&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1SL9KZ9_1wdNIT5n8pdeDsomPS60vSGpm/view"
-    },
-    {
-      "id": "1ZOY9GLPKv9nnPkL1U36cs7q4VYcmGMFB",
-      "name": "Cultivate (Barter).png",
-      "image": "https://drive.google.com/thumbnail?id=1ZOY9GLPKv9nnPkL1U36cs7q4VYcmGMFB&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1ZOY9GLPKv9nnPkL1U36cs7q4VYcmGMFB&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1ZOY9GLPKv9nnPkL1U36cs7q4VYcmGMFB/view"
-    },
-    {
-      "id": "1qt8A-VIILfOWqrEj_8AODqgwRhJixME7",
-      "name": "Dance of the Manse (Summon Familiar).png",
-      "image": "https://drive.google.com/thumbnail?id=1qt8A-VIILfOWqrEj_8AODqgwRhJixME7&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1qt8A-VIILfOWqrEj_8AODqgwRhJixME7&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1qt8A-VIILfOWqrEj_8AODqgwRhJixME7/view"
-    },
-    {
-      "id": "1t4TruF44FqzRSSnXJT34PmXVqM-Et_-3",
-      "name": "Farseek (Clear Skies - LOK VAH KOOR).png",
-      "image": "https://drive.google.com/thumbnail?id=1t4TruF44FqzRSSnXJT34PmXVqM-Et_-3&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1t4TruF44FqzRSSnXJT34PmXVqM-Et_-3&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1t4TruF44FqzRSSnXJT34PmXVqM-Et_-3/view"
-    },
-    {
-      "id": "1aNvY4z_wEcHHc9ptAKwWIVSmH6RrNK5m",
-      "name": "Nature’s Lore (Storm Call - STRUN BAH QO).png",
-      "image": "https://drive.google.com/thumbnail?id=1aNvY4z_wEcHHc9ptAKwWIVSmH6RrNK5m&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1aNvY4z_wEcHHc9ptAKwWIVSmH6RrNK5m&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1aNvY4z_wEcHHc9ptAKwWIVSmH6RrNK5m/view"
-    },
-    {
-      "id": "1mC413-h5xf4alP_QebWYPTtuEXJPgjyt",
-      "name": "Three Visits (Journey to Sovngarde).png",
-      "image": "https://drive.google.com/thumbnail?id=1mC413-h5xf4alP_QebWYPTtuEXJPgjyt&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1mC413-h5xf4alP_QebWYPTtuEXJPgjyt&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1mC413-h5xf4alP_QebWYPTtuEXJPgjyt/view"
-    },
-    {
-      "id": "12Mt3KXczGuJJFv9AywbLisqZDqCFCR9H",
-      "name": "Vandalblast (Fire Breath - YOL TOOR SHUL).png",
-      "image": "https://drive.google.com/thumbnail?id=12Mt3KXczGuJJFv9AywbLisqZDqCFCR9H&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=12Mt3KXczGuJJFv9AywbLisqZDqCFCR9H&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/12Mt3KXczGuJJFv9AywbLisqZDqCFCR9H/view"
     },
     {
       "id": "1G5DR2FgBXJmDOXHCKwf1DCPXKLfs5Q2B",

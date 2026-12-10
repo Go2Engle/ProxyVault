@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 280,
+  "totalImages": 271,
   "partial": false,
   "images": [
     {
@@ -527,55 +527,6 @@
       "image": "https://drive.google.com/thumbnail?id=18sf5puXjDZBofzgqTeHe0m0l68g94aPJ&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=18sf5puXjDZBofzgqTeHe0m0l68g94aPJ&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/18sf5puXjDZBofzgqTeHe0m0l68g94aPJ/view"
-    },
-    {
-      "id": "1rzsp-kfu-oGdCJJh9aCRZMud8wd-eorp",
-      "name": "Aggravated Assault.png",
-      "image": "https://drive.google.com/thumbnail?id=1rzsp-kfu-oGdCJJh9aCRZMud8wd-eorp&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1rzsp-kfu-oGdCJJh9aCRZMud8wd-eorp&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1rzsp-kfu-oGdCJJh9aCRZMud8wd-eorp/view"
-    },
-    {
-      "id": "1l93jnhyhyifNzJ3jiANwoDdHiR9yIi4x",
-      "name": "Aura Shards (Altar of Power).png",
-      "image": "https://drive.google.com/thumbnail?id=1l93jnhyhyifNzJ3jiANwoDdHiR9yIi4x&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1l93jnhyhyifNzJ3jiANwoDdHiR9yIi4x&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1l93jnhyhyifNzJ3jiANwoDdHiR9yIi4x/view"
-    },
-    {
-      "id": "1PHo-_YxTmrbkw1u9vHIgj4dk6U6a2wlI",
-      "name": "Fighter Class (Chozo Training).png",
-      "image": "https://drive.google.com/thumbnail?id=1PHo-_YxTmrbkw1u9vHIgj4dk6U6a2wlI&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1PHo-_YxTmrbkw1u9vHIgj4dk6U6a2wlI&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1PHo-_YxTmrbkw1u9vHIgj4dk6U6a2wlI/view"
-    },
-    {
-      "id": "1_CbCESF23hTf8VP8ilBRe_pcxRdp7rSF",
-      "name": "Sigarda’s Aid (The Chozo Trial)_2.png",
-      "image": "https://drive.google.com/thumbnail?id=1_CbCESF23hTf8VP8ilBRe_pcxRdp7rSF&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1_CbCESF23hTf8VP8ilBRe_pcxRdp7rSF&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1_CbCESF23hTf8VP8ilBRe_pcxRdp7rSF/view"
-    },
-    {
-      "id": "1jiQlAxYjtXjpDTq7yw-Jx8zoVeQR28u2",
-      "name": "Sigarda’s Aid (The Chozo Trial).png",
-      "image": "https://drive.google.com/thumbnail?id=1jiQlAxYjtXjpDTq7yw-Jx8zoVeQR28u2&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1jiQlAxYjtXjpDTq7yw-Jx8zoVeQR28u2&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1jiQlAxYjtXjpDTq7yw-Jx8zoVeQR28u2/view"
-    },
-    {
-      "id": "1O6G78nXIx8mv2eZFRZuWIFVNu-RGV9w2",
-      "name": "Sylvan Library (Restricted Laboratory).png",
-      "image": "https://drive.google.com/thumbnail?id=1O6G78nXIx8mv2eZFRZuWIFVNu-RGV9w2&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1O6G78nXIx8mv2eZFRZuWIFVNu-RGV9w2&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1O6G78nXIx8mv2eZFRZuWIFVNu-RGV9w2/view"
-    },
-    {
-      "id": "155wfQVANawPZANtABp332y0vFS5KD7sR",
-      "name": "Trouble in Pairs.png",
-      "image": "https://drive.google.com/thumbnail?id=155wfQVANawPZANtABp332y0vFS5KD7sR&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=155wfQVANawPZANtABp332y0vFS5KD7sR&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/155wfQVANawPZANtABp332y0vFS5KD7sR/view"
     },
     {
       "id": "1hqPTTwb1b4veQkyn5aTzSmtfJcTPRzl1",
@@ -1388,20 +1339,6 @@
       "image": "https://drive.google.com/thumbnail?id=1tK8k6p-sCi-5gv3GqH_Vkrlb_dVJLL-y&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1tK8k6p-sCi-5gv3GqH_Vkrlb_dVJLL-y&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1tK8k6p-sCi-5gv3GqH_Vkrlb_dVJLL-y/view"
-    },
-    {
-      "id": "1QM8xfhpP_06PJNT1nkbsgi4rAWEyXuGH",
-      "name": "Forge Anew (Sequence Break).png",
-      "image": "https://drive.google.com/thumbnail?id=1QM8xfhpP_06PJNT1nkbsgi4rAWEyXuGH&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1QM8xfhpP_06PJNT1nkbsgi4rAWEyXuGH&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1QM8xfhpP_06PJNT1nkbsgi4rAWEyXuGH/view"
-    },
-    {
-      "id": "1FR1pKE8iNAlRo_VxBYY5M0aJ_jL_vxOT",
-      "name": "Reconnaissance.png",
-      "image": "https://drive.google.com/thumbnail?id=1FR1pKE8iNAlRo_VxBYY5M0aJ_jL_vxOT&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1FR1pKE8iNAlRo_VxBYY5M0aJ_jL_vxOT&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1FR1pKE8iNAlRo_VxBYY5M0aJ_jL_vxOT/view"
     },
     {
       "id": "1NuLJ5iV8UsXknQ8hFPDLXOaLPL1YIlRC",

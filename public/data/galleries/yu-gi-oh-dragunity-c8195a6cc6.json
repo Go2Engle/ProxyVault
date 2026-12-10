@@ -1,6 +1,6 @@
 {
   "provider": "Google Drive",
-  "totalImages": 109,
+  "totalImages": 108,
   "partial": false,
   "images": [
     {
@@ -121,13 +121,6 @@
       "image": "https://drive.google.com/thumbnail?id=1HFQ5kO51zn1WYnh3i9W3n9WbWWQu7keB&sz=w1600",
       "thumbnail": "https://drive.google.com/thumbnail?id=1HFQ5kO51zn1WYnh3i9W3n9WbWWQu7keB&sz=w520",
       "sourceUrl": "https://drive.google.com/file/d/1HFQ5kO51zn1WYnh3i9W3n9WbWWQu7keB/view"
-    },
-    {
-      "id": "1r-tEYmAHGOmxCkt--YHIngi7okWAMkzy",
-      "name": "Arna Kennerüd, Skycaptain [Nickname, Alternate, Anime, JP Showcase, Pop-Out, YGO].png",
-      "image": "https://drive.google.com/thumbnail?id=1r-tEYmAHGOmxCkt--YHIngi7okWAMkzy&sz=w1600",
-      "thumbnail": "https://drive.google.com/thumbnail?id=1r-tEYmAHGOmxCkt--YHIngi7okWAMkzy&sz=w520",
-      "sourceUrl": "https://drive.google.com/file/d/1r-tEYmAHGOmxCkt--YHIngi7okWAMkzy/view"
     },
     {
       "id": "1JuCOsFxx3tdxWb62faE-WsXW_qUKLXbF",
