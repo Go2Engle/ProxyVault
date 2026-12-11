@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "final-fantasy-xiv-jobs-classes-58f851ccf5",
     "hollow-knight-silksong-hornet-f8ff51985c",
     "hollow-knight-silksong-51ae251c70",
     "pok-mon-c25f9ccbd6",
     "pok-mon-8444e254bb",
-    "naruto-2d060bf6b3",
-    "final-fantasy-lands-fec8b45a4e"
+    "naruto-2d060bf6b3"
   ],
   "decks": [
     {
@@ -7697,6 +7697,26 @@
         "path": "./data/galleries/final-fantasy-989ab58f27.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1GhdtOkp-Oxuxws9GUppQqTv5VNNtu9bO&sz=w520"
       }
+    },
+    {
+      "id": "final-fantasy-xiv-jobs-classes-58f851ccf5",
+      "kind": "deck",
+      "theme": "Final Fantasy XIV (Jobs & Classes)",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/1YIFQBz2NZCTKvGGe7Mf3rnrHAHkn7x9V?usp=drive_link"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/usmfAbYD0ne_0hC1qLYOvg"
+      },
+      "creator": {
+        "label": "Speedster2814",
+        "url": "https://www.reddit.com/r/mpcproxies/s/Rbrg3f9AQd"
+      },
+      "notes": "Card Back, Tokens, Alt Arts/Frames, Sideboard",
+      "commanderArchetype": "Jodah - Legends (WUBRG)",
+      "aiUse": ""
     },
     {
       "id": "final-fantasy-monsters-81604c9de5",
