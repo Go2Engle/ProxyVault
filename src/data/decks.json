@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "fire-emblem-three-houses-43ee31fe24",
     "final-fantasy-xiv-jobs-classes-58f851ccf5",
     "hollow-knight-silksong-hornet-f8ff51985c",
     "hollow-knight-silksong-51ae251c70",
     "pok-mon-c25f9ccbd6",
-    "pok-mon-8444e254bb",
-    "naruto-2d060bf6b3"
+    "pok-mon-8444e254bb"
   ],
   "decks": [
     {
@@ -7202,7 +7202,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/6/0/605b2218-0eab-4c9d-a5d8-7fab342137a0.jpg?1783906199",
+            "image": "https://cards.scryfall.io/normal/front/6/0/605b2218-0eab-4c9d-a5d8-7fab342137a0.jpg?1797089199",
             "set": "FIC",
             "collectorNumber": "486"
           },
@@ -7370,7 +7370,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/e/9/e99933e3-9237-45e8-b067-44367fc21430.jpg?1783906216",
+            "image": "https://cards.scryfall.io/normal/front/e/9/e99933e3-9237-45e8-b067-44367fc21430.jpg?1797089284",
             "set": "FIC",
             "collectorNumber": "408"
           },
@@ -7817,6 +7817,26 @@
       },
       "notes": "Tokens",
       "commanderArchetype": "Go-Shintai - Shrines (WUBRG)",
+      "aiUse": ""
+    },
+    {
+      "id": "fire-emblem-three-houses-43ee31fe24",
+      "kind": "deck",
+      "theme": "Fire Emblem: Three Houses",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/s/e21a7da029"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/ulgTusCmtk2cOBDVNecFbg"
+      },
+      "creator": {
+        "label": "Sheilindra",
+        "url": "https://www.reddit.com/r/magicproxies/s/r2qzk6Lzrr"
+      },
+      "notes": "",
+      "commanderArchetype": "Kenrith - Human Typal (WUBRG)",
       "aiUse": ""
     },
     {
@@ -9933,7 +9953,7 @@
             "manaCost": "{R}{R}{W}{W}{W}{B}{B}",
             "manaValue": 7.0,
             "typeLine": "Sorcery",
-            "image": "https://cards.scryfall.io/normal/front/9/3/930bc0f5-758a-49a7-ab23-5b74802bcddb.jpg?1783906247",
+            "image": "https://cards.scryfall.io/normal/front/9/3/930bc0f5-758a-49a7-ab23-5b74802bcddb.jpg?1797089588",
             "set": "FIC",
             "collectorNumber": "329"
           },
@@ -13042,7 +13062,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/f/c/fc99e7b0-0f2c-4a2b-938b-abd31b71cd4f.jpg?1783906205",
+            "image": "https://cards.scryfall.io/normal/front/f/c/fc99e7b0-0f2c-4a2b-938b-abd31b71cd4f.jpg?1797089638",
             "set": "FIC",
             "collectorNumber": "435"
           },
@@ -13054,7 +13074,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/3/e/3ede4ff9-b0f6-4075-b7ad-3ec90497d0f6.jpg?1783906204",
+            "image": "https://cards.scryfall.io/normal/front/3/e/3ede4ff9-b0f6-4075-b7ad-3ec90497d0f6.jpg?1797089928",
             "set": "FIC",
             "collectorNumber": "436"
           },
@@ -13066,7 +13086,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/0/4/04dc78e1-50d8-493a-9c1f-9c1d95343fff.jpg?1783906203",
+            "image": "https://cards.scryfall.io/normal/front/0/4/04dc78e1-50d8-493a-9c1f-9c1d95343fff.jpg?1797089897",
             "set": "FIC",
             "collectorNumber": "437"
           },
@@ -33823,7 +33843,7 @@
             "manaCost": "{4}",
             "manaValue": 4.0,
             "typeLine": "Creature Artifact — Golem",
-            "image": "https://cards.scryfall.io/normal/front/6/4/64d2d473-9157-408a-b088-1489306c1912.jpg?1783906236",
+            "image": "https://cards.scryfall.io/normal/front/6/4/64d2d473-9157-408a-b088-1489306c1912.jpg?1797089388",
             "set": "FIC",
             "collectorNumber": "360"
           },
@@ -34099,7 +34119,7 @@
             "manaCost": "{1}",
             "manaValue": 1.0,
             "typeLine": "Artifact — Equipment",
-            "image": "https://cards.scryfall.io/normal/front/f/5/f50acbb6-b295-4aaa-bd75-7a94b704b945.jpg?1783906242",
+            "image": "https://cards.scryfall.io/normal/front/f/5/f50acbb6-b295-4aaa-bd75-7a94b704b945.jpg?1797089311",
             "set": "FIC",
             "collectorNumber": "338"
           },
@@ -34219,7 +34239,7 @@
             "manaCost": "{2}",
             "manaValue": 2.0,
             "typeLine": "Artifact — Equipment",
-            "image": "https://cards.scryfall.io/normal/front/1/b/1beee53e-9380-481e-86a6-d13645a6a5a5.jpg?1783906235",
+            "image": "https://cards.scryfall.io/normal/front/1/b/1beee53e-9380-481e-86a6-d13645a6a5a5.jpg?1797089358",
             "set": "FIC",
             "collectorNumber": "361"
           },
@@ -34399,7 +34419,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/c/2/c2bc3f62-1e3a-4ec3-a83b-f6547d7c7b0d.jpg?1783906229",
+            "image": "https://cards.scryfall.io/normal/front/c/2/c2bc3f62-1e3a-4ec3-a83b-f6547d7c7b0d.jpg?1797089883",
             "set": "FIC",
             "collectorNumber": "377"
           },
@@ -34423,7 +34443,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land — Plains Forest",
-            "image": "https://cards.scryfall.io/normal/front/5/d/5d33aeaa-df27-4c41-9926-79e9dc6a9c69.jpg?1783906227",
+            "image": "https://cards.scryfall.io/normal/front/5/d/5d33aeaa-df27-4c41-9926-79e9dc6a9c69.jpg?1797089886",
             "set": "FIC",
             "collectorNumber": "378"
           },
@@ -34483,7 +34503,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/1/0/1028b210-db71-4bbd-8bd7-59dc4032f426.jpg?1783906219",
+            "image": "https://cards.scryfall.io/normal/front/1/0/1028b210-db71-4bbd-8bd7-59dc4032f426.jpg?1797089889",
             "set": "FIC",
             "collectorNumber": "396"
           },
@@ -34615,7 +34635,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/5/b/5b0275b1-64bc-4c78-ac1a-9bd31399b946.jpg?1783906205",
+            "image": "https://cards.scryfall.io/normal/front/5/b/5b0275b1-64bc-4c78-ac1a-9bd31399b946.jpg?1797089894",
             "set": "FIC",
             "collectorNumber": "432"
           },
