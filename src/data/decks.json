@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "final-fantasy-xiv-full-art-lands-eeba71c9fd",
     "fire-emblem-three-houses-43ee31fe24",
     "final-fantasy-xiv-jobs-classes-58f851ccf5",
     "hollow-knight-silksong-hornet-f8ff51985c",
     "hollow-knight-silksong-51ae251c70",
-    "pok-mon-c25f9ccbd6",
-    "pok-mon-8444e254bb"
+    "pok-mon-c25f9ccbd6"
   ],
   "decks": [
     {
@@ -6974,7 +6974,7 @@
             "manaCost": "{0}",
             "manaValue": 0.0,
             "typeLine": "Legendary Artifact",
-            "image": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1783934955",
+            "image": "https://cards.scryfall.io/normal/front/6/6/66024e69-ad60-4c9a-a0ca-da138d33ad80.jpg?1797246666",
             "set": "DOM",
             "collectorNumber": "224"
           },
@@ -8496,7 +8496,7 @@
             "manaCost": "{0}",
             "manaValue": 0.0,
             "typeLine": "Legendary Artifact",
-            "image": "https://cards.scryfall.io/normal/front/5/6/56001a36-126b-4c08-af98-a6cc4d84210e.jpg?1783930101",
+            "image": "https://cards.scryfall.io/normal/front/5/6/56001a36-126b-4c08-af98-a6cc4d84210e.jpg?1797246675",
             "set": "2XM",
             "collectorNumber": "275"
           },
@@ -8844,7 +8844,7 @@
             "manaCost": "",
             "manaValue": 0.0,
             "typeLine": "Land",
-            "image": "https://cards.scryfall.io/normal/front/a/a/aac0c8df-f01d-4178-8d66-ee603f814d24.jpg?1783939223",
+            "image": "https://cards.scryfall.io/normal/front/a/a/aac0c8df-f01d-4178-8d66-ee603f814d24.jpg?1797249518",
             "set": "VMA",
             "collectorNumber": "305"
           },
@@ -9905,7 +9905,7 @@
             "manaCost": "{2}{R}",
             "manaValue": 3.0,
             "typeLine": "Sorcery",
-            "image": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1783912996",
+            "image": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574",
             "set": "MKC",
             "collectorNumber": "156"
           },
@@ -16611,7 +16611,7 @@
             "manaCost": "{2}{R}",
             "manaValue": 3.0,
             "typeLine": "Sorcery",
-            "image": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1783912996",
+            "image": "https://cards.scryfall.io/normal/front/9/9/99e0c371-1024-4432-9fd9-3bc29c8d38e4.jpg?1797249574",
             "set": "MKC",
             "collectorNumber": "156"
           },
@@ -34347,7 +34347,7 @@
             "manaCost": "{3}{W}",
             "manaValue": 4.0,
             "typeLine": "Enchantment",
-            "image": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1783915712",
+            "image": "https://cards.scryfall.io/normal/front/8/6/861b5889-0183-4bee-afeb-a4b2aa700a8e.jpg?1797249405",
             "set": "CMM",
             "collectorNumber": "57"
           },
@@ -36916,7 +36916,7 @@
         "label": "MoFroGT",
         "url": "https://www.reddit.com/r/mpcproxies/s/Jr8FGPSA2B"
       },
-      "notes": "Fetches, Shocks, Bondlands, Fastlands, Verges, and more"
+      "notes": "Shocks, Fetches, Bondlands, Fastlands, Verges, and more"
     },
     {
       "id": "final-fantasy-scions-spellcraft-precon-upgrades-db56262bad",
@@ -36942,6 +36942,24 @@
         "path": "./data/galleries/final-fantasy-scions-spellcraft-precon-upgrades-db56262bad.json",
         "coverImage": "https://drive.google.com/thumbnail?id=1miaCZHNs2CwM6v3x75BRi2BWRfpdHMN0&sz=w520"
       }
+    },
+    {
+      "id": "final-fantasy-xiv-full-art-lands-eeba71c9fd",
+      "kind": "collection",
+      "theme": "Final Fantasy XIV (Full Art Lands)",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/1QqkUTa_l3RRW7pA49T2biXhN_AYWLMEl"
+      },
+      "decklist": {
+        "label": "",
+        "url": ""
+      },
+      "creator": {
+        "label": "Speedster2814",
+        "url": "https://www.reddit.com/r/mpcproxies/s/SwmEVqZV9y"
+      },
+      "notes": "Shocklands, Fetchlands, OG Duals, Basics, and a couple of extras"
     },
     {
       "id": "forgetful-fish-dand-n-d5249ba7d3",
