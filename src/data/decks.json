@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "destiny-guardians-1b90a33f02",
     "final-fantasy-xiv-full-art-lands-eeba71c9fd",
     "fire-emblem-three-houses-43ee31fe24",
     "final-fantasy-xiv-jobs-classes-58f851ccf5",
     "hollow-knight-silksong-hornet-f8ff51985c",
-    "hollow-knight-silksong-51ae251c70",
-    "pok-mon-c25f9ccbd6"
+    "hollow-knight-silksong-51ae251c70"
   ],
   "decks": [
     {
@@ -4346,6 +4346,26 @@
         "path": "./data/galleries/despicable-me-bb69fca4e8.json",
         "coverImage": "https://storage.ko-fi.com/cdn/useruploads/display/4b8d2c11-53fd-4c1b-ab4f-ab3a67cd9c71_promomainpage.png"
       }
+    },
+    {
+      "id": "destiny-guardians-1b90a33f02",
+      "kind": "deck",
+      "theme": "Destiny (Guardians)",
+      "deckSource": {
+        "label": "Ko-Fi",
+        "url": "https://ko-fi.com/post/Basic-Edition-Content-O5A12B8QJF"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/h2X2eUJGqUGL4svEmHBb5g"
+      },
+      "creator": {
+        "label": "WhiteRabbitMTG",
+        "url": "https://www.reddit.com/r/mpcproxies/s/H53nqmFTYr"
+      },
+      "notes": "",
+      "commanderArchetype": "Tazri - Equipment, Party (WUBRG)",
+      "aiUse": ""
     },
     {
       "id": "destiny-2-villains-cb3809e127",
