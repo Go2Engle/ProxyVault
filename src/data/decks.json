@@ -1,12 +1,12 @@
 {
   "source": "https://docs.google.com/spreadsheets/d/1jkYdBdhP5s6yOirrgTSbBF9Qr1fum1-2gHOxNQCzFC4/edit?gid=0#gid=0",
   "newlyAdded": [
+    "five-nights-at-freddy-s-e286cd4f17",
     "expedition-33-b441eb92f6",
     "destiny-guardians-1b90a33f02",
     "final-fantasy-xiv-full-art-lands-eeba71c9fd",
     "fire-emblem-three-houses-43ee31fe24",
-    "final-fantasy-xiv-jobs-classes-58f851ccf5",
-    "hollow-knight-silksong-hornet-f8ff51985c"
+    "final-fantasy-xiv-jobs-classes-58f851ccf5"
   ],
   "decks": [
     {
@@ -7877,6 +7877,26 @@
       },
       "notes": "",
       "commanderArchetype": "Kenrith - Human Typal (WUBRG)",
+      "aiUse": ""
+    },
+    {
+      "id": "five-nights-at-freddy-s-e286cd4f17",
+      "kind": "deck",
+      "theme": "Five Nights at Freddy's",
+      "deckSource": {
+        "label": "Google Drive",
+        "url": "https://drive.google.com/drive/folders/1U53TxYqxlo22yEksFuBOyWBWiG3Ij2Bw?usp=drive_link"
+      },
+      "decklist": {
+        "label": "Moxfield",
+        "url": "https://moxfield.com/decks/7Ba3piwXP0iwnTWMsFS8fg"
+      },
+      "creator": {
+        "label": "Darkestsunlights",
+        "url": "https://www.reddit.com/r/mpcproxies/s/AZUUQoesBQ"
+      },
+      "notes": "Tokens, Sideboard",
+      "commanderArchetype": "Hei Bai - Shrines (WUBRG)",
       "aiUse": ""
     },
     {
